@@ -1,0 +1,82 @@
+[
+ {
+  "name": "DeepInfra",
+  "website": "https://deepinfra.com/",
+  "base_url": "https://api.deepinfra.com/v1/openai",
+  "hosts": "No (none found)",
+  "examples": "",
+  "note": "Public /v1/openai/models (167) has no uncensored/RP finetunes (checked 2026-12-11)."
+ },
+ {
+  "name": "Novita AI",
+  "website": "https://novita.ai/",
+  "base_url": "https://api.novita.ai/v3/openai",
+  "hosts": "No (none found)",
+  "examples": "",
+  "note": "Public /v3/openai/models (45) has no uncensored/RP finetunes (checked 2026-12-11)."
+ },
+ {
+  "name": "AIHubMix",
+  "website": "https://aihubmix.com/",
+  "base_url": "https://aihubmix.com/v1",
+  "hosts": "Yes",
+  "examples": "Gryphe/MythoMax-L2-13b",
+  "note": "Only Gryphe/MythoMax-L2-13b (RP finetune) in 628 models (checked 2026-12-11)."
+ },
+ {
+  "name": "Kilo AI Gateway",
+  "website": "https://kilo.ai/gateway",
+  "base_url": "https://ai-gateway.kilo.ai/api/v1",
+  "hosts": "Yes",
+  "examples": "cognitivecomputations/dolphin-mistral-24b-venice-edition, thedrummer/cydonia-24b-v4.1, nousresearch/hermes-4-405b, thedrummer/skyfall-36b-v2, aion-labs/aion-rp-llama-3.1-8b, thedrummer/unslopnemo-12b ...",
+  "note": "Free models are Nemotron/ERNIE etc. (none uncensored); paid Venice Uncensored/Cydonia/Hermes mirrored from OpenRouter."
+ },
+ {
+  "name": "Hugging Face Inference Providers",
+  "website": "https://huggingface.co/docs/inference-providers",
+  "base_url": "https://router.huggingface.co/v1",
+  "hosts": "Yes",
+  "examples": "dphn/Dolphin-Mistral-24B-Venice-Edition, NousResearch/Hermes-4-405B, Gryphe/MythoMax-L2-13b, Sao10K/L3-8B-Lunaris-v1",
+  "note": "103 models; only dphn/Dolphin-Mistral-24B-Venice-Edition (Venice provider, paid), MythoMax and Lunaris (Parasail, paid). Official pricing page: free users get NO monthly credits (credits must be purchased; PRO/Team get included credits)."
+ },
+ {
+  "name": "Together AI",
+  "website": "https://www.together.ai/",
+  "base_url": "https://api.together.xyz/v1",
+  "hosts": "Not verifiable without API key",
+  "examples": "",
+  "note": "Public model list requires an API key (401) - not verifiable without one. No uncensored finetunes confirmed."
+ },
+ {
+  "name": "Groq",
+  "website": "https://groq.com/",
+  "base_url": "https://api.groq.com/openai/v1",
+  "hosts": "Not verifiable without API key",
+  "examples": "",
+  "note": "Model list requires a key (401); not verified. Not known for uncensored models; Groq free tier is for standard models."
+ },
+ {
+  "name": "Fireworks AI",
+  "website": "https://fireworks.ai/",
+  "base_url": "https://api.fireworks.ai/inference/v1",
+  "hosts": "Not verifiable without API key",
+  "examples": "",
+  "note": "Model list requires a key (401); not verified."
+ },
+ {
+  "name": "Hyperbolic",
+  "website": "https://hyperbolic.ai/",
+  "base_url": "https://api.hyperbolic.xyz/v1",
+  "hosts": "Not verifiable without API key",
+  "examples": "",
+  "note": "Model list requires a key (401); not verified."
+ },
+ {
+  "name": "Grex Labs",
+  "website": "https://www.grexlabs.in/",
+  "base_url": "https://www.grexlabs.in/api/v1",
+  "hosts": "No (none found)",
+  "examples": "",
+  "note": "Free anonymous router (30 free models of 304) but none are uncensored by name (checked 2026-12-11)."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Unrestrictable chat",
+  "url": "https://unrestrictable.ai/chat",
+  "type": "Free chat, no account",
+  "free": "10 free turns/day with no account on ~200 models; free account adds 10 messages + 2 images/day",
+  "signup": "None to try",
+  "notes": "Hundreds of uncensored/abliterated models (live list: 266 strict matches)",
+  "link_status": "OK",
+  "verification": "Page text read 2026-12-11"
+ },
+ {
+  "name": "NoMask.ai chat",
+  "url": "https://nomask.ai/chat",
+  "type": "Free chat, no account",
+  "free": "Free plan forever; guests chat with included models within a daily allowance",
+  "signup": "None",
+  "notes": "DeepSeek V4.1 Flash 1017 Uncensored, GLM 5.3 Flash Uncensored, Qwen4 35B A3B Uncensored",
+  "link_status": "OK",
+  "verification": "Page text read 2026-12-11"
+ },
+ {
+  "name": "KoboldAI Lite",
+  "url": "https://lite.koboldai.net/",
+  "type": "Free web UI for AI Horde",
+  "free": "Runs on AI Horde volunteer workers (free); page also notes Pollinations.ai text API is free without key (ad-supported)",
+  "signup": "None (anonymous Horde key)",
+  "notes": "Whatever Horde workers serve: heretic/uncensored Gemma 4, Cydonia, Stheno, Skyfall ...",
+  "link_status": "OK",
+  "verification": "Page loaded; Horde models verified live"
+ },
+ {
+  "name": "NoRefuse.org",
+  "url": "https://norefuse.org/uncensored-ai-chatbot",
+  "type": "Free chat, no login",
+  "free": "10 free daily turns; chats not stored server-side",
+  "signup": "None",
+  "notes": "Abliterated chat (model list not published)",
+  "link_status": "OK",
+  "verification": "Page text read 2026-12-11"
+ },
+ {
+  "name": "unbottled.ai",
+  "url": "https://unbottled.ai/en-GB/story/abliterated-ai-chat",
+  "type": "Free chat credits",
+  "free": "Guests get 20 free credits/month",
+  "signup": "None for guest",
+  "notes": "8 abliterated models (Qwen 4 35B Uncensored, GLM 5.3 Flash Uncensored, DeepSeek V4.1 Flash Uncensored ...)",
+  "link_status": "OK",
+  "verification": "Page text read 2026-12-11"
+ },
+ {
+  "name": "Venice.ai chat",
+  "url": "https://venice.ai/chat",
+  "type": "Free account tier",
+  "free": "Free: base models, 10 text prompts/day, 15 image prompts/day; paid tiers unlimited",
+  "signup": "Free account",
+  "notes": "Venice Uncensored family (see Providers sheet)",
+  "link_status": "OK (redirect)",
+  "verification": "Pricing page read 2026-12-11"
+ },
+ {
+  "name": "Infermatic web chat",
+  "url": "https://infermatic.ai/",
+  "type": "Free plan",
+  "free": "Free: 1 model, 60-token replies, 300 messages/day, no card",
+  "signup": "Free account",
+  "notes": "Uncensored model catalogue (18 on paid plans)",
+  "link_status": "OK (fetch fallback)",
+  "verification": "Pricing page read 2026-12-11"
+ },
+ {
+  "name": "SillyTavern (frontend)",
+  "url": "https://docs.sillytavern.app/",
+  "type": "Open-source chat UI (local install)",
+  "free": "Free software; docs say you can use AI Horde for instant out-of-the-box chatting; also connects to OpenAI-compatible APIs (Kitani, Inferway, etc.)",
+  "signup": "None",
+  "notes": "Any backend you connect",
+  "link_status": "OK",
+  "verification": "Docs read 2026-12-11"
+ },
+ {
+  "name": "Perchance AI character chat",
+  "url": "https://perchance.org/ai-character-chat",
+  "type": "Free character chat",
+  "free": "Free browser character chat (not re-verified this run)",
+  "signup": "None (not re-verified)",
+  "notes": "Site-provided model",
+  "link_status": "OK",
+  "verification": "Link check only"
+ },
+ {
+  "name": "JanitorAI",
+  "url": "https://janitorai.com/",
+  "type": "Character-chat platform",
+  "free": "Free to use with built-in model; also accepts custom OpenAI-compatible proxies such as Kitani (per Kitani docs)",
+  "signup": "Account",
+  "notes": "Built-in model + custom API",
+  "link_status": "OK (fetch fallback)",
+  "verification": "Link check only; page text not verified"
+ },
+ {
+  "name": "SpicyChat",
+  "url": "https://spicychat.ai/",
+  "type": "Character-chat platform",
+  "free": "Free tier with limits (not re-verified)",
+  "signup": "Account",
+  "notes": "Site models",
+  "link_status": "OK",
+  "verification": "Link check only"
+ },
+ {
+  "name": "Chub.ai",
+  "url": "https://chub.ai/",
+  "type": "Character hub / chat",
+  "free": "Character cards + chat; can use custom OpenAI-compatible endpoints (Kitani docs)",
+  "signup": "Account",
+  "notes": "Custom API",
+  "link_status": "OK",
+  "verification": "Link check only (blocks bots with 403)"
+ },
+ {
+  "name": "Dolphin chat (dphn.ai)",
+  "url": "https://chat.dphn.ai/",
+  "type": "Hosted chat for Dolphin models",
+  "free": "Web chat for the Dolphin model family (not verified this run)",
+  "signup": "Unknown",
+  "notes": "Dolphin models",
+  "link_status": "Blocked (403, fetch timed out)",
+  "verification": "Link check only (blocks bots with 403)"
+ },
+ {
+  "name": "Free HF Spaces demos",
+  "url": "https://huggingface.co/spaces",
+  "type": "Hosted demos",
+  "free": "See the \"HF Spaces & Free Inference\" sheet for Spaces that were running on 2026-12-11",
+  "signup": "None",
+  "notes": "Abliterated/uncensored demo Spaces",
+  "link_status": "OK",
+  "verification": "HF API checked 2026-12-11"
+ }
+]

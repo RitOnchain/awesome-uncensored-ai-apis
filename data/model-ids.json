@@ -1,0 +1,322 @@
+[
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/Cydonia-24B-v4.3-heretic-v2.Q4_K_M",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/gemma-4-31B-it-heretic",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/Cydonia-24B-v4.3-heretic-Q4_K_M",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/gemma-4-26B-A4B-it-uncensored-heretic",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "aphrodite/TheDrummer/Skyfall-31B-v4.2",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/L3-8B-Stheno-v3.2",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "AI Horde",
+  "link": "https://aihorde.net/",
+  "base_url": "https://oai.aihorde.net/v1",
+  "model": "koboldcpp/L3-8B-Stheno-v3.2-Q8_0",
+  "limit": "Free; anonymous key 0000000000; queue-based",
+  "notes": "Worker-hosted; availability varies minute to minute"
+ },
+ {
+  "provider": "Kitani",
+  "link": "https://kitani.ai/",
+  "base_url": "https://api.kitani.ai/v1",
+  "model": "qwen/qwen4-35b-a3b-uncensored",
+  "limit": "Free: 200 requests/day, 20 requests/min (account key required)",
+  "notes": "4th model is the base (non-uncensored) Qwen4"
+ },
+ {
+  "provider": "Kitani",
+  "link": "https://kitani.ai/",
+  "base_url": "https://api.kitani.ai/v1",
+  "model": "qwen/qwen4-35b-a3b-abliterated",
+  "limit": "Free: 200 requests/day, 20 requests/min (account key required)",
+  "notes": "4th model is the base (non-uncensored) Qwen4"
+ },
+ {
+  "provider": "Kitani",
+  "link": "https://kitani.ai/",
+  "base_url": "https://api.kitani.ai/v1",
+  "model": "qwen/qwen3.8-27b-uncensored",
+  "limit": "Free: 200 requests/day, 20 requests/min (account key required)",
+  "notes": "4th model is the base (non-uncensored) Qwen4"
+ },
+ {
+  "provider": "Kitani",
+  "link": "https://kitani.ai/",
+  "base_url": "https://api.kitani.ai/v1",
+  "model": "qwen/qwen4-35b-a3b",
+  "limit": "Free: 200 requests/day, 20 requests/min (account key required)",
+  "notes": "4th model is the base (non-uncensored) Qwen4"
+ },
+ {
+  "provider": "Inferway",
+  "link": "https://inferway.ai/",
+  "base_url": "https://api.inferway.ai/v1",
+  "model": "qwen/qwen4-35b-a3b-uncensored",
+  "limit": "Free tier: 2M tokens/day (Qwen4 35B) and 600K tokens/day (Qwen3.8 27B)",
+  "notes": "Free account/key required"
+ },
+ {
+  "provider": "Inferway",
+  "link": "https://inferway.ai/",
+  "base_url": "https://api.inferway.ai/v1",
+  "model": "inferway/qwen3.8-27b-uncensored",
+  "limit": "Free tier: 2M tokens/day (Qwen4 35B) and 600K tokens/day (Qwen3.8 27B)",
+  "notes": "Free account/key required"
+ },
+ {
+  "provider": "APIsFreeLLM",
+  "link": "https://apillmfree.com/",
+  "base_url": "https://api.apillmfree.com/v1",
+  "model": "free-ai",
+  "limit": "No key. Model \"free-ai\" (~35B uncensored fine-tune per provider). Per IP: 1 req/s (burst 3), 2 parallel, 10,000 requests or 10M tokens/day; 32K context.",
+  "notes": "Live-tested"
+ },
+ {
+  "provider": "Pollinations",
+  "link": "https://pollinations.ai/",
+  "base_url": "https://gen.pollinations.ai/v1",
+  "model": "community/tomdacatto/Qwen3.8-27B-Uncensored",
+  "limit": "Paid from free Quest pollen balance (key required)",
+  "notes": "Allowance not verified"
+ },
+ {
+  "provider": "Pollinations",
+  "link": "https://pollinations.ai/",
+  "base_url": "https://gen.pollinations.ai/v1",
+  "model": "community/tomdacatto/gemma-4-31B-it-uncensored",
+  "limit": "Paid from free Quest pollen balance (key required)",
+  "notes": "Allowance not verified"
+ },
+ {
+  "provider": "Pollinations",
+  "link": "https://pollinations.ai/",
+  "base_url": "https://gen.pollinations.ai/v1",
+  "model": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
+  "limit": "Paid from free Quest pollen balance (key required)",
+  "notes": "Allowance not verified"
+ },
+ {
+  "provider": "uncensored-llm.sbs",
+  "link": "https://uncensored-llm.sbs/",
+  "base_url": "https://uncensored-llm.sbs/v1",
+  "model": "uncensored-llm-70b",
+  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
+  "notes": "Unverified/incoherent model names"
+ },
+ {
+  "provider": "uncensored-llm.sbs",
+  "link": "https://uncensored-llm.sbs/",
+  "base_url": "https://uncensored-llm.sbs/v1",
+  "model": "uncensored-llm-70b-32b",
+  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
+  "notes": "Unverified/incoherent model names"
+ },
+ {
+  "provider": "uncensored-llm.sbs",
+  "link": "https://uncensored-llm.sbs/",
+  "base_url": "https://uncensored-llm.sbs/v1",
+  "model": "uncensored-llm-70b-8b",
+  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
+  "notes": "Unverified/incoherent model names"
+ },
+ {
+  "provider": "Unrestrictable (chat)",
+  "link": "https://unrestrictable.ai/chat",
+  "base_url": "(web chat only for free turns)",
+  "model": "abliterated-model",
+  "limit": "10 free turns/day no account; +10 messages/day with free account",
+  "notes": "Named models are those cited on the chat page"
+ },
+ {
+  "provider": "Unrestrictable (chat)",
+  "link": "https://unrestrictable.ai/chat",
+  "base_url": "(web chat only for free turns)",
+  "model": "abliterated-model-large",
+  "limit": "10 free turns/day no account; +10 messages/day with free account",
+  "notes": "Named models are those cited on the chat page"
+ },
+ {
+  "provider": "Unrestrictable (chat)",
+  "link": "https://unrestrictable.ai/chat",
+  "base_url": "(web chat only for free turns)",
+  "model": "abliterated-model-large-flash",
+  "limit": "10 free turns/day no account; +10 messages/day with free account",
+  "notes": "Named models are those cited on the chat page"
+ },
+ {
+  "provider": "Unrestrictable (chat)",
+  "link": "https://unrestrictable.ai/chat",
+  "base_url": "(web chat only for free turns)",
+  "model": "abliterated-model-large-v2",
+  "limit": "10 free turns/day no account; +10 messages/day with free account",
+  "notes": "Named models are those cited on the chat page"
+ },
+ {
+  "provider": "Unrestrictable (chat)",
+  "link": "https://unrestrictable.ai/chat",
+  "base_url": "(web chat only for free turns)",
+  "model": "(~200 models total marked \"Free to try\")",
+  "limit": "10 free turns/day no account; +10 messages/day with free account",
+  "notes": "Named models are those cited on the chat page"
+ },
+ {
+  "provider": "NoMask (chat)",
+  "link": "https://nomask.ai/chat",
+  "base_url": "(web chat only)",
+  "model": "DeepSeek V4.1 Flash 1017 Uncensored",
+  "limit": "Free plan, daily message allowance",
+  "notes": ""
+ },
+ {
+  "provider": "NoMask (chat)",
+  "link": "https://nomask.ai/chat",
+  "base_url": "(web chat only)",
+  "model": "GLM 5.3 Flash Uncensored",
+  "limit": "Free plan, daily message allowance",
+  "notes": ""
+ },
+ {
+  "provider": "NoMask (chat)",
+  "link": "https://nomask.ai/chat",
+  "base_url": "(web chat only)",
+  "model": "Qwen4 35B A3B Uncensored",
+  "limit": "Free plan, daily message allowance",
+  "notes": ""
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "olafangensan-glm-4.7-flash-heretic",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "venice-uncensored-1-2",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "venice-uncensored-role-play",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "deepseek-v4-1-flash-uncensored",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "deepseek-v4-1-flash-1017-uncensored",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ },
+ {
+  "provider": "Venice.ai (chat)",
+  "link": "https://venice.ai/chat",
+  "base_url": "(web chat free tier; API paid)",
+  "model": "glm-5-3-flash-uncensored",
+  "limit": "10 text prompts/day free web tier",
+  "notes": "Models listed in live Venice /models"
+ }
+]

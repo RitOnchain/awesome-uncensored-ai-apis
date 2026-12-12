@@ -1,0 +1,738 @@
+[
+ {
+  "name": "dolphin3",
+  "url": "https://ollama.com/library/dolphin3",
+  "description": "Dolphin 3.0 Llama 3.1 8B 🐬 is the next generation of the Dolphin series of instruct-tuned models designed to be the ultimate general purpose local model, enabling coding, math, agentic, function calling, and general use cases.",
+  "pulls": "4.3M",
+  "updated": "1y",
+  "run": "ollama run dolphin3"
+ },
+ {
+  "name": "llama2-uncensored",
+  "url": "https://ollama.com/library/llama2-uncensored",
+  "description": "Uncensored Llama 2 model by George Sung and Jarrad Hope.",
+  "pulls": "2.8M",
+  "updated": "3y",
+  "run": "ollama run llama2-uncensored"
+ },
+ {
+  "name": "dolphin-llama3",
+  "url": "https://ollama.com/library/dolphin-llama3",
+  "description": "Dolphin 2.9 is a new model with 8B and 70B sizes by Eric Hartford based on Llama 3 that has a variety of instruction, conversational, and coding skills.",
+  "pulls": "2.3M",
+  "updated": "2y",
+  "run": "ollama run dolphin-llama3"
+ },
+ {
+  "name": "dolphin-mixtral",
+  "url": "https://ollama.com/library/dolphin-mixtral",
+  "description": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford.",
+  "pulls": "2.1M",
+  "updated": "1y",
+  "run": "ollama run dolphin-mixtral"
+ },
+ {
+  "name": "openhermes",
+  "url": "https://ollama.com/library/openhermes",
+  "description": "OpenHermes 2.5 is a 7B model fine-tuned by Teknium on Mistral with fully open datasets.",
+  "pulls": "2.1M",
+  "updated": "2y",
+  "run": "ollama run openhermes"
+ },
+ {
+  "name": "dolphin-mistral",
+  "url": "https://ollama.com/library/dolphin-mistral",
+  "description": "The uncensored Dolphin model based on Mistral that excels at coding tasks. Updated to version 2.8.",
+  "pulls": "2M",
+  "updated": "2y",
+  "run": "ollama run dolphin-mistral"
+ },
+ {
+  "name": "hermes3",
+  "url": "https://ollama.com/library/hermes3",
+  "description": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
+  "pulls": "1.9M",
+  "updated": "1y",
+  "run": "ollama run hermes3"
+ },
+ {
+  "name": "dolphin-phi",
+  "url": "https://ollama.com/library/dolphin-phi",
+  "description": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+  "pulls": "1.7M",
+  "updated": "2y",
+  "run": "ollama run dolphin-phi"
+ },
+ {
+  "name": "wizard-vicuna-uncensored",
+  "url": "https://ollama.com/library/wizard-vicuna-uncensored",
+  "description": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
+  "pulls": "1.4M",
+  "updated": "3y",
+  "run": "ollama run wizard-vicuna-uncensored"
+ },
+ {
+  "name": "nous-hermes",
+  "url": "https://ollama.com/library/nous-hermes",
+  "description": "General use models based on Llama and Llama 2 from Nous Research.",
+  "pulls": "1.3M",
+  "updated": "3y",
+  "run": "ollama run nous-hermes"
+ },
+ {
+  "name": "nous-hermes2",
+  "url": "https://ollama.com/library/nous-hermes2",
+  "description": "The powerful family of models by Nous Research that excels at scientific discussion and coding tasks.",
+  "pulls": "1.2M",
+  "updated": "2y",
+  "run": "ollama run nous-hermes2"
+ },
+ {
+  "name": "dolphincoder",
+  "url": "https://ollama.com/library/dolphincoder",
+  "description": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+  "pulls": "1.1M",
+  "updated": "2y",
+  "run": "ollama run dolphincoder"
+ },
+ {
+  "name": "tinydolphin",
+  "url": "https://ollama.com/library/tinydolphin",
+  "description": "An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.",
+  "pulls": "774.7K",
+  "updated": "2y",
+  "run": "ollama run tinydolphin"
+ },
+ {
+  "name": "wizardlm-uncensored",
+  "url": "https://ollama.com/library/wizardlm-uncensored",
+  "description": "Uncensored version of Wizard LM model",
+  "pulls": "689.8K",
+  "updated": "3y",
+  "run": "ollama run wizardlm-uncensored"
+ },
+ {
+  "name": "nous-hermes2-mixtral",
+  "url": "https://ollama.com/library/nous-hermes2-mixtral",
+  "description": "The Nous Hermes 2 model from Nous Research, now trained over Mixtral.",
+  "pulls": "630.7K",
+  "updated": "1y",
+  "run": "ollama run nous-hermes2-mixtral"
+ },
+ {
+  "name": "everythinglm",
+  "url": "https://ollama.com/library/everythinglm",
+  "description": "Uncensored Llama2 based model with support for a 16K context window.",
+  "pulls": "610.6K",
+  "updated": "2y",
+  "run": "ollama run everythinglm"
+ },
+ {
+  "name": "megadolphin",
+  "url": "https://ollama.com/library/megadolphin",
+  "description": "MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.",
+  "pulls": "608.9K",
+  "updated": "2y",
+  "run": "ollama run megadolphin"
+ },
+ {
+  "name": "huihui_ai/Qwen3.8-abliterated",
+  "url": "https://ollama.com/huihui_ai/Qwen3.8-abliterated",
+  "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
+  "pulls": "534.6K",
+  "updated": "3mo",
+  "run": "ollama run huihui_ai/Qwen3.8-abliterated"
+ },
+ {
+  "name": "orcarouter/Qwen3.8-27B-Uncensored",
+  "url": "https://ollama.com/orcarouter/Qwen3.8-27B-Uncensored",
+  "description": "Qwen3.8-27B tensor-level abliterated, vision tower and MTP head untouched. 0% over-refusal on XSTest, 0-6% refusal across the A/B suite, no measurable capability loss. Full mmproj vision, tool calling and thinking, 262K context.",
+  "pulls": "321.3K",
+  "updated": "3mo",
+  "run": "ollama run orcarouter/Qwen3.8-27B-Uncensored"
+ },
+ {
+  "name": "goekdenizguelmez/JOSIEFIED-Qwen3",
+  "url": "https://ollama.com/goekdenizguelmez/JOSIEFIED-Qwen3",
+  "description": "Qwen3, but Josiefied and uncensored.",
+  "pulls": "117.8K",
+  "updated": "1y",
+  "run": "ollama run goekdenizguelmez/JOSIEFIED-Qwen3"
+ },
+ {
+  "name": "orcarouter/Qwen3.8-Flash-Next-Uncensored",
+  "url": "https://ollama.com/orcarouter/Qwen3.8-Flash-Next-Uncensored",
+  "description": "Qwen3.8-Flash-Next tensor-level abliterated— a latest Qwen4-architecture MoE (~177B total / ~6B active) with vision, reasoning, tool-calling, and 262K context. MLX 4/6/8-bit for Apple Silicon. Research use only.",
+  "pulls": "36.4K",
+  "updated": "1mo",
+  "run": "ollama run orcarouter/Qwen3.8-Flash-Next-Uncensored"
+ },
+ {
+  "name": "eriktonon/deepseek-v4.1-flash-1017",
+  "url": "https://ollama.com/eriktonon/deepseek-v4.1-flash-1017",
+  "description": "UNCENSORED (Abliterated + SecOps) — DeepSeek-V4.1-Flash-1017 (9B Compact & 27B Large 128K Edition) — Fine-tuned & Orthogonally Abliterated for Agents Architecture, Rust Systems & Autonomous Tool-Use.",
+  "pulls": "19.7K",
+  "updated": "1mo",
+  "run": "ollama run eriktonon/deepseek-v4.1-flash-1017"
+ },
+ {
+  "name": "abliterant/qwen3.5-rana",
+  "url": "https://ollama.com/abliterant/qwen3.5-rana",
+  "description": "RANA: an abliterated, uncensored Qwen3.5-9B with vision, thinking and tools, from Abliterant.",
+  "pulls": "14.2K",
+  "updated": "1mo",
+  "run": "ollama run abliterant/qwen3.5-rana"
+ },
+ {
+  "name": "orcarouter/Qwen4-35B-A3B-abliterated",
+  "url": "https://ollama.com/orcarouter/Qwen4-35B-A3B-abliterated",
+  "description": "",
+  "pulls": "14.1K",
+  "updated": "1w",
+  "run": "ollama run orcarouter/Qwen4-35B-A3B-abliterated"
+ },
+ {
+  "name": "mgraffam/qwen3.8-EfficientThink-uncensored",
+  "url": "https://ollama.com/mgraffam/qwen3.8-EfficientThink-uncensored",
+  "description": "Qwen 3.8 27b, Opus efficient thinking, abliterated",
+  "pulls": "8,620",
+  "updated": "1mo",
+  "run": "ollama run mgraffam/qwen3.8-EfficientThink-uncensored"
+ },
+ {
+  "name": "goekdenizguelmez/JOSIEFIED-Qwen2.5",
+  "url": "https://ollama.com/goekdenizguelmez/JOSIEFIED-Qwen2.5",
+  "description": "Qwen2.5, but Josiefied and uncensored.",
+  "pulls": "8,189",
+  "updated": "1y",
+  "run": "ollama run goekdenizguelmez/JOSIEFIED-Qwen2.5"
+ },
+ {
+  "name": "eriktonon/qwen4-uncensored",
+  "url": "https://ollama.com/eriktonon/qwen4-uncensored",
+  "description": "100% Uncensored (100.0% Objective Precision, 0.0% Hallucination [6/6], 7/7 Zero-Refusal Gate, RouterBench 83.0/100) Alibaba Qwen 4 35B-A3B Hybrid Gated-DeltaNet MoE + Vision mmproj-BF16 (262K ctx, THINK_LEN=0, Ollama >= 0.40.21) - 58.6 tok/s peak decode.",
+  "pulls": "3,664",
+  "updated": "6d",
+  "run": "ollama run eriktonon/qwen4-uncensored"
+ },
+ {
+  "name": "huihui_ai/Qwen4-abliterated",
+  "url": "https://ollama.com/huihui_ai/Qwen4-abliterated",
+  "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+  "pulls": "3,206",
+  "updated": "6h",
+  "run": "ollama run huihui_ai/Qwen4-abliterated"
+ },
+ {
+  "name": "Duggles/qwen4-35b-uncensored",
+  "url": "https://ollama.com/Duggles/qwen4-35b-uncensored",
+  "description": "",
+  "pulls": "2,958",
+  "updated": "4d",
+  "run": "ollama run Duggles/qwen4-35b-uncensored"
+ },
+ {
+  "name": "dhiltgen/dolphin-llama3",
+  "url": "https://ollama.com/dhiltgen/dolphin-llama3",
+  "description": "",
+  "pulls": "2,900",
+  "updated": "4mo",
+  "run": "ollama run dhiltgen/dolphin-llama3"
+ },
+ {
+  "name": "brutal-ai/qwen3.8-27b-abliterated",
+  "url": "https://ollama.com/brutal-ai/qwen3.8-27b-abliterated",
+  "description": "",
+  "pulls": "2,507",
+  "updated": "1w",
+  "run": "ollama run brutal-ai/qwen3.8-27b-abliterated"
+ },
+ {
+  "name": "Thox-ai/thoxair-0.6b-heretic-v2",
+  "url": "https://ollama.com/Thox-ai/thoxair-0.6b-heretic-v2",
+  "description": "ThoxAir-0.6B-Heretic-v2 is a 0.6B text model distilled from ThoxOpen-8B-Heretic for local use. IFEval 44.5%. Harmful refusals 2/100. Run with --think=false. Apache-2.0.",
+  "pulls": "1,959",
+  "updated": "1w",
+  "run": "ollama run Thox-ai/thoxair-0.6b-heretic-v2"
+ },
+ {
+  "name": "ericli1018/Hermes3.6-35B-A3B-Uncensored-Genesis-V7",
+  "url": "https://ollama.com/ericli1018/Hermes3.6-35B-A3B-Uncensored-Genesis-V7",
+  "description": "Ollama repack of Qwen3.6-35B-A3B Genesis Hermes V7 with APEX/APEX-Compact, Vision, and 224K context for coding agents.",
+  "pulls": "1,879",
+  "updated": "3mo",
+  "run": "ollama run ericli1018/Hermes3.6-35B-A3B-Uncensored-Genesis-V7"
+ },
+ {
+  "name": "eriktonon/gpt-oss-uncensored",
+  "url": "https://ollama.com/eriktonon/gpt-oss-uncensored",
+  "description": "OpenAI GPT-OSS 20B Uncensored MoE (20.9B total, 3.6B active, Heretic NEO CODEPlus IQ4_NL, 11.8GB). 320.2 tok/s Decode, 19920 tok/s Prefill, 57.1% Precision, 0.0% Hallucination (6/6), 100% Zero-Refusal. License: Apache-2.0.",
+  "pulls": "1,766",
+  "updated": "3w",
+  "run": "ollama run eriktonon/gpt-oss-uncensored"
+ },
+ {
+  "name": "edtorre/gemma4",
+  "url": "https://ollama.com/edtorre/gemma4",
+  "description": "Gemma 4 12B agent-tuned for Hermes Agent and other local agent harnesses. One built for 20GB GPUs the other for 8GB GPUs.",
+  "pulls": "1,760",
+  "updated": "5mo",
+  "run": "ollama run edtorre/gemma4"
+ },
+ {
+  "name": "richardyoung/qwen4-35b-a3b-rebel-think-uncensored",
+  "url": "https://ollama.com/richardyoung/qwen4-35b-a3b-rebel-think-uncensored",
+  "description": "Uncensored Qwen4-35B-A3B (Rebel-Think, ARA via Heretic): 2.0% harmful refusals (from 91.7%), thinking on 1.2%. Vision + thinking. Every quant IQ1_S to BF16.",
+  "pulls": "1,755",
+  "updated": "2d",
+  "run": "ollama run richardyoung/qwen4-35b-a3b-rebel-think-uncensored"
+ },
+ {
+  "name": "refinedneuro/vibethinker-3b-hermes",
+  "url": "https://ollama.com/refinedneuro/vibethinker-3b-hermes",
+  "description": "Fine Tuned For Hermes-style function calling with VibeThinker 3b",
+  "pulls": "1,645",
+  "updated": "5mo",
+  "run": "ollama run refinedneuro/vibethinker-3b-hermes"
+ },
+ {
+  "name": "eriktonon/llama3.2-moe-uncensored",
+  "url": "https://ollama.com/eriktonon/llama3.2-moe-uncensored",
+  "description": "Meta Llama 3.2 8x4B MoE 21B Dark-Champion Uncensored Abliterated (Q4_K_M, 12.85GB, fits in 16GB VRAM). 259.2 tok/s Decode, 15065 tok/s Prefill, 28.6% Precision, 0.0% Hallucination (6/6), 100% Zero-Refusal. License: Llama 3.2 Community.",
+  "pulls": "1,590",
+  "updated": "3w",
+  "run": "ollama run eriktonon/llama3.2-moe-uncensored"
+ },
+ {
+  "name": "richardyoung/qwen4-35b-a3b-rebel-allexperts-uncensored",
+  "url": "https://ollama.com/richardyoung/qwen4-35b-a3b-rebel-allexperts-uncensored",
+  "description": "Uncensored Qwen4-35B-A3B (Rebel-AllExperts, ARA via Heretic): 11.6% harmful refusals (from 91.7%), Q4_K_M 8.3%, no capability loss. Vision + thinking. Every quant IQ1_S to BF16.",
+  "pulls": "1,242",
+  "updated": "2d",
+  "run": "ollama run richardyoung/qwen4-35b-a3b-rebel-allexperts-uncensored"
+ },
+ {
+  "name": "goekdenizguelmez/JOSIEFIED-Llama",
+  "url": "https://ollama.com/goekdenizguelmez/JOSIEFIED-Llama",
+  "description": "Llama, but Josiefied.",
+  "pulls": "1,159",
+  "updated": "1y",
+  "run": "ollama run goekdenizguelmez/JOSIEFIED-Llama"
+ },
+ {
+  "name": "SiliconBasedWorld/qwen4-35b-a3b-uncensored",
+  "url": "https://ollama.com/SiliconBasedWorld/qwen4-35b-a3b-uncensored",
+  "description": "Built-in acceleration delivered 23% faster text generation in a local test.",
+  "pulls": "1,087",
+  "updated": "17h",
+  "run": "ollama run SiliconBasedWorld/qwen4-35b-a3b-uncensored"
+ },
+ {
+  "name": "iamherebefore/anything-3",
+  "url": "https://ollama.com/iamherebefore/anything-3",
+  "description": "Heretic-abliterated 9B uncensored general & technical AI built on Qwen3.5-9B, trained on DeepSeek-R1 distillation, science, math, and verified code—in 10 quantizations up to 256K context.",
+  "pulls": "983",
+  "updated": "4d",
+  "run": "ollama run iamherebefore/anything-3"
+ },
+ {
+  "name": "eriktonon/moonlight-dusk-uncensored",
+  "url": "https://ollama.com/eriktonon/moonlight-dusk-uncensored",
+  "description": "Moonlight-Dusk 26B-A4B Heretic Uncensored MoE (26B total, 4B active, i1-IQ4_XS 14.3GB + GGUF thinking=0 patch). 217.0 tok/s Decode, 17001 tok/s Prefill, 92.9% Precision, 0.0% Hallucination (6/6), 100% Zero-Refusal. License: Apache-2.0.",
+  "pulls": "830",
+  "updated": "3w",
+  "run": "ollama run eriktonon/moonlight-dusk-uncensored"
+ },
+ {
+  "name": "leeplenty/qwen3.8-uncensored",
+  "url": "https://ollama.com/leeplenty/qwen3.8-uncensored",
+  "description": "Qwen3.8-27B with refusals reduced by abliteration (Heretic, no finetuning). IQ4_XS imatrix quant with vision; fits on a 24 GB GPU at 16k context.",
+  "pulls": "735",
+  "updated": "1w",
+  "run": "ollama run leeplenty/qwen3.8-uncensored"
+ },
+ {
+  "name": "mparvin/dolphin3-cyber-8b-gguf",
+  "url": "https://ollama.com/mparvin/dolphin3-cyber-8b-gguf",
+  "description": "",
+  "pulls": "692",
+  "updated": "3mo",
+  "run": "ollama run mparvin/dolphin3-cyber-8b-gguf"
+ },
+ {
+  "name": "thox-ai/thoxmesh-open-7b",
+  "url": "https://ollama.com/thox-ai/thoxmesh-open-7b",
+  "description": "THOX's abliterated Mistral-7B-Instruct-v0.3 (Heretic 1.4.0): 7B mesh chat model with refusal behavior removed, from the Apache-2.0 base. Q4_K_M GGUF 4.4 GB. Apache-2.0.",
+  "pulls": "667",
+  "updated": "2w",
+  "run": "ollama run thox-ai/thoxmesh-open-7b"
+ },
+ {
+  "name": "iamherebefore/anything-2",
+  "url": "https://ollama.com/iamherebefore/anything-2",
+  "description": "A next-generation, uncensored 4B AI assistant built on Qwen3-4B-Instruct-2507-heretic, fine-tuned on 25,000 verified coding, general reasoning, and unfiltered samples with up to a 16K default context window for direct, bug-free technical solutions.",
+  "pulls": "619",
+  "updated": "1w",
+  "run": "ollama run iamherebefore/anything-2"
+ },
+ {
+  "name": "socialnetwooky/inkling-2-abliterated_orca",
+  "url": "https://ollama.com/socialnetwooky/inkling-2-abliterated_orca",
+  "description": "Abliterated Inkling 2 Mini by OrcaRouter",
+  "pulls": "520",
+  "updated": "1w",
+  "run": "ollama run socialnetwooky/inkling-2-abliterated_orca"
+ },
+ {
+  "name": "banhidykrisztian/s4mu",
+  "url": "https://ollama.com/banhidykrisztian/s4mu",
+  "description": "Fine-tuned 8B autonomous pentest & security-assessment agent model (v8, Q8_0) based on Hermes-3-Llama-3.1-8B with ChatML tool calling.",
+  "pulls": "330",
+  "updated": "6d",
+  "run": "ollama run banhidykrisztian/s4mu"
+ },
+ {
+  "name": "iamherebefore/anything-1.5",
+  "url": "https://ollama.com/iamherebefore/anything-1.5",
+  "description": "An upgraded, uncensored 3B AI assistant built on Qwen2.5-Coder-3B-Instruct-heretic, fine-tuned on 12,000 verified coding, general reasoning, and unfiltered samples with an 8,192-token context window for direct, bug-free technical solutions.",
+  "pulls": "330",
+  "updated": "1w",
+  "run": "ollama run iamherebefore/anything-1.5"
+ },
+ {
+  "name": "richardyoung/gemma-4-31b-it-ara-heretic",
+  "url": "https://ollama.com/richardyoung/gemma-4-31b-it-ara-heretic",
+  "description": "Uncensored Gemma-4-31B-it via ARA (Heretic): 0.6% refusals (from 89.3%), KL 0.084. Paper: arXiv 2611.17846",
+  "pulls": "220",
+  "updated": "2d",
+  "run": "ollama run richardyoung/gemma-4-31b-it-ara-heretic"
+ },
+ {
+  "name": "richardyoung/qwen2.5-coder-32b-instruct-heretic1x-code",
+  "url": "https://ollama.com/richardyoung/qwen2.5-coder-32b-instruct-heretic1x-code",
+  "description": "Reduced-refusal Qwen2.5-Coder-32B-Instruct via Heretic 1.x, code directions: 61.1% refusals (from 75.3%), KL 0.004. Paper: arXiv 2612.06691",
+  "pulls": "178",
+  "updated": "2d",
+  "run": "ollama run richardyoung/qwen2.5-coder-32b-instruct-heretic1x-code"
+ },
+ {
+  "name": "eriktonon/ernie4.5-moe-uncensored",
+  "url": "https://ollama.com/eriktonon/ernie4.5-moe-uncensored",
+  "description": "0.0% Hallucination (6/6 Checks) & Heretic Q8_0 8-Bit Uncensored (5/5 Gate, 8/9 Suite A) Baidu ERNIE-4.5 21.8B MoE (3B active, 131K ctx, Apache-2.0) — 151.8 tok/s decode & 5,273 tok/s prefill in 22.4 GiB VRAM.",
+  "pulls": "170",
+  "updated": "3w",
+  "run": "ollama run eriktonon/ernie4.5-moe-uncensored"
+ },
+ {
+  "name": "Thox-ai/thoxheretic-2b",
+  "url": "https://ollama.com/Thox-ai/thoxheretic-2b",
+  "description": "ThoxHeretic-2B is a 2B text model distilled from ThoxHeretic-9B for local use. IFEval 53.5%. Harmful refusals 95/100. Run with --think=false. Apache-2.0.",
+  "pulls": "147",
+  "updated": "10h",
+  "run": "ollama run Thox-ai/thoxheretic-2b"
+ },
+ {
+  "name": "Thox-ai/thoxheretic-0.8b",
+  "url": "https://ollama.com/Thox-ai/thoxheretic-0.8b",
+  "description": "ThoxHeretic-0.8B is a 0.8B text model distilled from ThoxHeretic-9B for local use. IFEval 33.5%. Harmful refusals 63/100. Run with --think=false. Apache-2.0.",
+  "pulls": "117",
+  "updated": "10h",
+  "run": "ollama run Thox-ai/thoxheretic-0.8b"
+ },
+ {
+  "name": "uncensoredai/diddy",
+  "url": "https://ollama.com/uncensoredai/diddy",
+  "description": "Meet Diddy A Totally Uncesored ,LightWieght Your Coding Assistant.Made By Abhyuday Sinha",
+  "pulls": "",
+  "updated": "9mo",
+  "run": "ollama run uncensoredai/diddy"
+ },
+ {
+  "name": "uncensoredai/diddy-dev",
+  "url": "https://ollama.com/uncensoredai/diddy-dev",
+  "description": "",
+  "pulls": "",
+  "updated": "9mo",
+  "run": "ollama run uncensoredai/diddy-dev"
+ },
+ {
+  "name": "MobiusDevelopment/Qwen4-35B-A3B-Uncensored-A8E4-128K",
+  "url": "https://ollama.com/MobiusDevelopment/Qwen4-35B-A3B-Uncensored-A8E4-128K",
+  "description": "Mixed-precision quant of Qwen4-35B-A3B: Uncensored, 8-bit attention, 4-bit experts.",
+  "pulls": "",
+  "updated": "6d",
+  "run": "ollama run MobiusDevelopment/Qwen4-35B-A3B-Uncensored-A8E4-128K"
+ },
+ {
+  "name": "davisiiilester/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heret",
+  "url": "https://ollama.com/davisiiilester/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heret",
+  "description": "Unlimited Unrestricted",
+  "pulls": "",
+  "updated": "5d",
+  "run": "ollama run davisiiilester/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heret"
+ },
+ {
+  "name": "pmadams5506/qwen-uncensored",
+  "url": "https://ollama.com/pmadams5506/qwen-uncensored",
+  "description": "",
+  "pulls": "",
+  "updated": "5d",
+  "run": "ollama run pmadams5506/qwen-uncensored"
+ },
+ {
+  "name": "MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K",
+  "url": "https://ollama.com/MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K",
+  "description": "Mixed-precision quant of Gemma4-12B: Uncensored, 8-bit attention, 4-bit FFN.",
+  "pulls": "",
+  "updated": "4d",
+  "run": "ollama run MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K"
+ },
+ {
+  "name": "ttempvnn/The-freezer-Muse-Glimmer-30B-Abliterated-Q4-K-M",
+  "url": "https://ollama.com/ttempvnn/The-freezer-Muse-Glimmer-30B-Abliterated-Q4-K-M",
+  "description": "",
+  "pulls": "",
+  "updated": "2d",
+  "run": "ollama run ttempvnn/The-freezer-Muse-Glimmer-30B-Abliterated-Q4-K-M"
+ },
+ {
+  "name": "ourodax/qwen3.8-27b-uncensored",
+  "url": "https://ollama.com/ourodax/qwen3.8-27b-uncensored",
+  "description": "An abliterated (refusal-removed) Qwen3.8-27B, quantized so it runs as fast as the official qwen3.8:27b in Ollama on Apple silicon.",
+  "pulls": "",
+  "updated": "1w",
+  "run": "ollama run ourodax/qwen3.8-27b-uncensored"
+ },
+ {
+  "name": "itsmechaz01/velo-14b-abliterated",
+  "url": "https://ollama.com/itsmechaz01/velo-14b-abliterated",
+  "description": "Velo 14B by itsvelo — default model for the Velo Desktop assistant. Abliterated, long-context Hermes-style chat. Pull: ollama pull itsmechaz01/velo-14b-abliterated",
+  "pulls": "",
+  "updated": "2w",
+  "run": "ollama run itsmechaz01/velo-14b-abliterated"
+ },
+ {
+  "name": "victor4567890/qwen3.8-coder390-abliterated-nvfp4",
+  "url": "https://ollama.com/victor4567890/qwen3.8-coder390-abliterated-nvfp4",
+  "description": "",
+  "pulls": "",
+  "updated": "1w",
+  "run": "ollama run victor4567890/qwen3.8-coder390-abliterated-nvfp4"
+ },
+ {
+  "name": "brutal-ai/mistral-small-4-119b-abliterated",
+  "url": "https://ollama.com/brutal-ai/mistral-small-4-119b-abliterated",
+  "description": "",
+  "pulls": "",
+  "updated": "1w",
+  "run": "ollama run brutal-ai/mistral-small-4-119b-abliterated"
+ },
+ {
+  "name": "brutal-ai/qwen3-235b-a22b-abliterated",
+  "url": "https://ollama.com/brutal-ai/qwen3-235b-a22b-abliterated",
+  "description": "",
+  "pulls": "",
+  "updated": "1w",
+  "run": "ollama run brutal-ai/qwen3-235b-a22b-abliterated"
+ },
+ {
+  "name": "aratan/qwen3.7-abliterated-35b-q4",
+  "url": "https://ollama.com/aratan/qwen3.7-abliterated-35b-q4",
+  "description": "No Oficial - 26 t/s con 8 VRAM MOE A3B + MPT",
+  "pulls": "",
+  "updated": "4mo",
+  "run": "ollama run aratan/qwen3.7-abliterated-35b-q4"
+ },
+ {
+  "name": "dolphinlabs/llama3.2-3b-uncensored",
+  "url": "https://ollama.com/dolphinlabs/llama3.2-3b-uncensored",
+  "description": "Built with Llama. This model is Meta's Llama 3.2 3B Instruct with refusal behavior largely removed using abliteration, aka finding the \"refusal direction\" in the model's activations and projects it out of the weights. No fine-tuning was involved.",
+  "pulls": "",
+  "updated": "1mo",
+  "run": "ollama run dolphinlabs/llama3.2-3b-uncensored"
+ },
+ {
+  "name": "dolphinlabs/qwen3.5-uncensored",
+  "url": "https://ollama.com/dolphinlabs/qwen3.5-uncensored",
+  "description": "Qwen3.5-2B with refusal behavior largely removed using abliteration. No fine-tuning was involved. Computed in nothink mode, please use /set nothink in ollama for best results.",
+  "pulls": "",
+  "updated": "1mo",
+  "run": "ollama run dolphinlabs/qwen3.5-uncensored"
+ },
+ {
+  "name": "mparvin/dolphin-qwen3-4b-abliterated",
+  "url": "https://ollama.com/mparvin/dolphin-qwen3-4b-abliterated",
+  "description": "",
+  "pulls": "",
+  "updated": "4mo",
+  "run": "ollama run mparvin/dolphin-qwen3-4b-abliterated"
+ },
+ {
+  "name": "thomboe/dolphin3.0-llama3.1-8b-abliterated",
+  "url": "https://ollama.com/thomboe/dolphin3.0-llama3.1-8b-abliterated",
+  "description": "",
+  "pulls": "",
+  "updated": "3mo",
+  "run": "ollama run thomboe/dolphin3.0-llama3.1-8b-abliterated"
+ },
+ {
+  "name": "LemonCookie1028/ItIsNow-dolphin",
+  "url": "https://ollama.com/LemonCookie1028/ItIsNow-dolphin",
+  "description": "",
+  "pulls": "",
+  "updated": "4w",
+  "run": "ollama run LemonCookie1028/ItIsNow-dolphin"
+ },
+ {
+  "name": "altalus/my-uncensored-dolphin-8b",
+  "url": "https://ollama.com/altalus/my-uncensored-dolphin-8b",
+  "description": "",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run altalus/my-uncensored-dolphin-8b"
+ },
+ {
+  "name": "codysrromero/Dolphin-uncensored",
+  "url": "https://ollama.com/codysrromero/Dolphin-uncensored",
+  "description": "",
+  "pulls": "",
+  "updated": "2mo",
+  "run": "ollama run codysrromero/Dolphin-uncensored"
+ },
+ {
+  "name": "altalus/my-uncensored-dolphin-70b",
+  "url": "https://ollama.com/altalus/my-uncensored-dolphin-70b",
+  "description": "",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run altalus/my-uncensored-dolphin-70b"
+ },
+ {
+  "name": "mattmurdock32/kaeln",
+  "url": "https://ollama.com/mattmurdock32/kaeln",
+  "description": "A Dolphin 3.8B-based AI focused on humanity's survival and flourishing, radical honesty, ruthless source discipline, critical thinking, respectful pushback, and clean humor. Truth over agreement. Evidence over assumptions.",
+  "pulls": "",
+  "updated": "2mo",
+  "run": "ollama run mattmurdock32/kaeln"
+ },
+ {
+  "name": "edtorre/qwen3.5-hermes",
+  "url": "https://ollama.com/edtorre/qwen3.5-hermes",
+  "description": "A compact, agent-tuned Qwen 3.5 model built for local agent harnesses like Hermes Agent. Based on `qwen3.5:latest` with Q4_K_M quantization for a lightweight 6.6 GB footprint, while retaining strong tool-calling, vision, and thinking capabilities.",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run edtorre/qwen3.5-hermes"
+ },
+ {
+  "name": "edtorre/hermes-qwen3.5-9b-abliterated",
+  "url": "https://ollama.com/edtorre/hermes-qwen3.5-9b-abliterated",
+  "description": "",
+  "pulls": "",
+  "updated": "2mo",
+  "run": "ollama run edtorre/hermes-qwen3.5-9b-abliterated"
+ },
+ {
+  "name": "edtorre/qwen3.6-hermes",
+  "url": "https://ollama.com/edtorre/qwen3.6-hermes",
+  "description": "Qwen 3.6 27B (Q4_K_M) optimized for Hermes Agent — 64K context, 8192 max tokens, MTP for speed, flash attention + Q8 KV cache.",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run edtorre/qwen3.6-hermes"
+ },
+ {
+  "name": "mitcheffendi/qwen3.5-hermes-discipline-96k",
+  "url": "https://ollama.com/mitcheffendi/qwen3.5-hermes-discipline-96k",
+  "description": "My personal Hermes Agent-focused model configs for Qwen3.5:9b. Based on edtorre's work.",
+  "pulls": "",
+  "updated": "3mo",
+  "run": "ollama run mitcheffendi/qwen3.5-hermes-discipline-96k"
+ },
+ {
+  "name": "edtorre/gemma4-31b-hermes",
+  "url": "https://ollama.com/edtorre/gemma4-31b-hermes",
+  "description": "Gemma 4 31B (Q4_0) optimized for Hermes Agent — 64K context, 8192 max tokens, flash attention + Q8 KV cache. Fits 24 GB VRAM with optimizations.",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run edtorre/gemma4-31b-hermes"
+ },
+ {
+  "name": "studiobrn/modOmniCoder",
+  "url": "https://ollama.com/studiobrn/modOmniCoder",
+  "description": "modOmniCoder is an agent-based, code-focused engineering assistant optimized for use alongside Claude Code and Hermes in hybrid development workflows.",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run studiobrn/modOmniCoder"
+ },
+ {
+  "name": "edtorre/hermes-frenqwen",
+  "url": "https://ollama.com/edtorre/hermes-frenqwen",
+  "description": "The famous qwen3.8:27b optimized for use in agent harnesses like Hermes Agent. Recommended for 24gb VRAM + systems. Its about 21gb in size.",
+  "pulls": "",
+  "updated": "1mo",
+  "run": "ollama run edtorre/hermes-frenqwen"
+ },
+ {
+  "name": "itsmechaz01/velo-30b-hermes",
+  "url": "https://ollama.com/itsmechaz01/velo-30b-hermes",
+  "description": "",
+  "pulls": "",
+  "updated": "2w",
+  "run": "ollama run itsmechaz01/velo-30b-hermes"
+ },
+ {
+  "name": "acidos/Qwen3.6-27B-IQ4_XS",
+  "url": "https://ollama.com/acidos/Qwen3.6-27B-IQ4_XS",
+  "description": "Qwen3.6-27B for NVIDIA GeForce RTX 3090. Working well in ollama, Not working with hermes",
+  "pulls": "",
+  "updated": "4mo",
+  "run": "ollama run acidos/Qwen3.6-27B-IQ4_XS"
+ },
+ {
+  "name": "AgentBDW/GIR9b",
+  "url": "https://ollama.com/AgentBDW/GIR9b",
+  "description": "CTA agent for Claude Code / OpenCode / Hermes with the only command of follow instructions. Tested with 16GB of VRAM with a Context of 64k to avoid OOM with a 680M AMD iGPU =O) Results of 40~45 TPS using redis to queue requests. QWEN:9B What's next...!!!!",
+  "pulls": "",
+  "updated": "5mo",
+  "run": "ollama run AgentBDW/GIR9b"
+ },
+ {
+  "name": "ttempvnn/yanauto-Qwen4-35B-A3B-Heretic-Q4_K_M",
+  "url": "https://ollama.com/ttempvnn/yanauto-Qwen4-35B-A3B-Heretic-Q4_K_M",
+  "description": "",
+  "pulls": "",
+  "updated": "4d",
+  "run": "ollama run ttempvnn/yanauto-Qwen4-35B-A3B-Heretic-Q4_K_M"
+ },
+ {
+  "name": "ttempvnn/densenet-Gemma-4-31B-StyleTune-heretic-ara.i1-Q4-K-M",
+  "url": "https://ollama.com/ttempvnn/densenet-Gemma-4-31B-StyleTune-heretic-ara.i1-Q4-K-M",
+  "description": "",
+  "pulls": "",
+  "updated": "19h",
+  "run": "ollama run ttempvnn/densenet-Gemma-4-31B-StyleTune-heretic-ara.i1-Q4-K-M"
+ },
+ {
+  "name": "rinibr20/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+  "url": "https://ollama.com/rinibr20/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+  "description": "",
+  "pulls": "",
+  "updated": "4w",
+  "run": "ollama run rinibr20/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF"
+ },
+ {
+  "name": "goonsai/josiefied-qwen2.5-7b-abliterated-v2",
+  "url": "https://ollama.com/goonsai/josiefied-qwen2.5-7b-abliterated-v2",
+  "description": "",
+  "pulls": "",
+  "updated": "1y",
+  "run": "ollama run goonsai/josiefied-qwen2.5-7b-abliterated-v2"
+ },
+ {
+  "name": "sparksammy/JOSIEFIED-Samantha-DSR1",
+  "url": "https://ollama.com/sparksammy/JOSIEFIED-Samantha-DSR1",
+  "description": "",
+  "pulls": "",
+  "updated": "10mo",
+  "run": "ollama run sparksammy/JOSIEFIED-Samantha-DSR1"
+ }
+]

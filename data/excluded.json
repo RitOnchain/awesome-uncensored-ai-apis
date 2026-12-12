@@ -1,0 +1,12 @@
+{
+  "_why": "Left out on purpose so the repo stays within GitHub's Acceptable Use Policies: tools built for hacking/malware, and uncensored image/video/voice generators that can make sexual or fake media of real people. Uncensored text models are all included.",
+  "spaces": [
+    {"id": "gimbx/Uncensored-HackerCoding-GPT", "reason": "hacking assistant"},
+    {"id": "secretvoice/uncensored-sexy-tts", "reason": "sexual voice generator"},
+    {"id": "packyyy/ltx-uncensored-studio", "reason": "uncensored video / image generator"},
+    {"id": "Heartsync/NSFW-Uncensored-new", "reason": "NSFW image-to-image generator"},
+    {"id": "reeky/noct-q-uncensored-demo", "reason": "uncensored image generator with reference images"},
+    {"id": "Winhardi/deepseek-v4-pro-qwen35-9b-heretic-chat", "reason": "bundles an uncensored image generator / editor"},
+    {"id": "kpsss34/F2-4B-Uncensored", "reason": "uncensored image generator"}
+  ]
+}

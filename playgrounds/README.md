@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[📊 UGI Leaderboard](../leaderboard/README.md)** · **[🤗 Spaces](../spaces/README.md)** · **[💬 Playgrounds](../playgrounds/README.md)** · **[💻 Local](../local/README.md)** · **[🚀 Quickstart](../guides/quickstart.md)**
 
-# 💬 Free uncensored chat playgrounds (14)
+# 💬 Free uncensored chat playgrounds (15)
 
 Chat in the browser, no code. Most have a small free daily allowance and **no API**. For an API, see [providers](../providers/README.md).
 
@@ -17,6 +17,7 @@ Chat in the browser, no code. Most have a small free daily allowance and **no AP
 | **[Perchance AI character chat](https://perchance.org/ai-character-chat)** | Free character chat | Free browser character chat (not re-verified this run) | None (not re-verified) | Site-provided model | Link check only |
 | **[JanitorAI](https://janitorai.com/)** | Character-chat platform | Free to use with built-in model; also accepts custom OpenAI-compatible proxies such as Kitani (per Kitani… | Account | Built-in model + custom API | Link check only; page text not verified |
 | **[SpicyChat](https://spicychat.ai/)** | Character-chat platform | Free tier with limits (not re-verified) | Account | Site models | Link check only |
+| **[DirtyWaifu](https://dirtywaifu.com/)** | Character-chat platform | Free browser preview; permanent pay-as-you-go credits (from 8 diamonds/turn, no monthly subscription) | Optional for preview | Built-in uncensored 18+ anime/roleplay models + one-click card/chat import | Verified 2026-12-23 |
 | **[Chub.ai](https://chub.ai/)** | Character hub / chat | Character cards + chat; can use custom OpenAI-compatible endpoints (Kitani docs) | Account | Custom API | Link check only (blocks bots with 403) |
 | **[Dolphin chat (dphn.ai)](https://chat.dphn.ai/)** | Hosted chat for Dolphin models | Web chat for the Dolphin model family (not verified this run) | Unknown | Dolphin models | Link check only (blocks bots with 403) |
 | **[Free HF Spaces demos](https://huggingface.co/spaces)** | Hosted demos | See the "HF Spaces & Free Inference" sheet for Spaces that were running on 2026-12-11 | None | Abliterated/uncensored demo Spaces | HF API checked 2026-12-11 |

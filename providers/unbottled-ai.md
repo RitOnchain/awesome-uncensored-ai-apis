@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #21 of 28 (score 35/100) |
+| Rank | #22 of 29 (score 35/100) |
 | Access | 💬 Free chat only (no free API) |
 | Verdict | Free chat credits (guest) |
 | Type | Free chat (credits) |

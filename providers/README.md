@@ -1,9 +1,9 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[📊 UGI Leaderboard](../leaderboard/README.md)** · **[🤗 Spaces](../spaces/README.md)** · **[💬 Playgrounds](../playgrounds/README.md)** · **[💻 Local](../local/README.md)** · **[🚀 Quickstart](../guides/quickstart.md)**
 
 
-# 🔑 Uncensored AI providers, ranked (28)
+# 🔑 Uncensored AI providers, ranked (29)
 
-Every provider we checked for uncensored, abliterated or low-refusal models, ranked 0-100 by how free it is, how many uncensored models it serves, and how easy the API is. **13 have something free** (7 with a free API); 15 are listed for completeness and are **not free**. Verified 2026-12-11. [How the score works](../leaderboard/method.md).
+Every provider we checked for uncensored, abliterated or low-refusal models, ranked 0-100 by how free it is, how many uncensored models it serves, and how easy the API is. **13 have something free** (7 with a free API); 16 are listed for completeness and are **not free**. Verified 2026-12-11. [How the score works](../leaderboard/method.md).
 
 ## 🔓 Free API, no key or no account (4)
 
@@ -29,29 +29,30 @@ Every provider we checked for uncensored, abliterated or low-refusal models, ran
 | 6 | **[Unrestrictable](../providers/unrestrictable.md)** | 💬 Chat only | Web chat: 10 free turns/day with no account on ~200 models; free account adds 10 messages + 2 images/day. API is… | None for 10 free turns; free account for more | `https://api.unrestrictable.ai/v1` | 72 |
 | 7 | **[Venice.ai](../providers/venice-ai.md)** | 💬 Chat only | Free web tier: base models, 10 text prompts/day, 15 image prompts/day. API runs on prepaid credits or DIEM staking (no… | Free account for web chat; API credits required | `https://api.venice.ai/api/v1` | 65 |
 | 12 | **[Infermatic](../providers/infermatic.md)** | 💬 Chat only | Free plan ($0, no card): web chat, 1 model, 60-token replies, 300 messages/day. API access starts at Essential… | Free account for web chat | `https://api.totalgpt.ai/v1` | 47 |
-| 15 | **[NoMask.ai](../providers/nomask-ai.md)** | 💬 Chat only | Free plan "$0 forever"; guests can chat with included models (DeepSeek V4.1 Flash 1017 Uncensored, GLM 5.3 Flash… | None | (no public API) | 43 |
-| 20 | **[NoRefuse.org](../providers/norefuse-org.md)** | 💬 Chat only | 10 free daily turns, no login; chats stay in browser tab. | None | (no public API) | 36 |
-| 21 | **[unbottled.ai](../providers/unbottled-ai.md)** | 💬 Chat only | Guests get 20 free credits/month; 8 abliterated models listed (e.g. Qwen 4 35B Uncensored ~0.4 credits per typical… | None for guest credits | (no public API stated) | 35 |
+| 16 | **[NoMask.ai](../providers/nomask-ai.md)** | 💬 Chat only | Free plan "$0 forever"; guests can chat with included models (DeepSeek V4.1 Flash 1017 Uncensored, GLM 5.3 Flash… | None | (no public API) | 43 |
+| 21 | **[NoRefuse.org](../providers/norefuse-org.md)** | 💬 Chat only | 10 free daily turns, no login; chats stay in browser tab. | None | (no public API) | 36 |
+| 22 | **[unbottled.ai](../providers/unbottled-ai.md)** | 💬 Chat only | Guests get 20 free credits/month; 8 abliterated models listed (e.g. Qwen 4 35B Uncensored ~0.4 credits per typical… | None for guest credits | (no public API stated) | 35 |
 
-## 💳 Checked: not free (15)
+## 💳 Checked: not free (16)
 
 | # | Provider | Access | What's free / limits | Sign-up | Base URL | Score |
 |---|---|---|---|---|---|---|
 | 8 | **[NanoGPT](../providers/nanogpt.md)** | 💳 Paid | $0 plan: one free model, web only. Uncensored models are pay-per-use from a $0.10 crypto / $1 card deposit; ~63… | Account optional; deposit from $0.10 | `https://nano-gpt.com/api/v1` | 60 |
 | 11 | **[OpenUncensored](../providers/openuncensored.md)** | 💳 Paid | No free tier stated; key issued after prepaid purchase (from $5), no sign-up form. | None (API key = account) | `https://api.openuncensored.com/v1` | 52 |
-| 13 | **[AI/ML API](../providers/ai-ml-api.md)** | 💳 Paid | Official docs 2026-12-11: "The Free Tier is currently paused." Third-party pages claiming free uncensored Qwen4 35B… | Account | `https://api.aimlapi.com/v1` | 44 |
-| 14 | **[BF16](../providers/bf16.md)** | 💳 Paid | Site states "No card"; no free quota found on the page. | Account | `https://api.bf16.ai/v1` | 44 |
-| 16 | **[Abliteration.ai](../providers/abliteration-ai.md)** | 💳 Paid | Free account to explore the console; eligible new accounts may receive introductory promotional credit; API uses… | Free account, no card to explore | `https://api.abliteration.ai/v1` | 41 |
-| 17 | **[OpenRouter](../providers/openrouter.md)** | 💳 Paid | Free (:free) models exist (14 today: Gemma 4, Nemotron, etc.) but none are uncensored. Uncensored/low-refusal paid… | Account; no card for :free models | `https://openrouter.ai/api/v1` | 40 |
-| 18 | **[UncensoredLabs](../providers/uncensoredlabs.md)** | 💳 Paid | No free tier found on site (prepaid). Free credits are not confirmed. | Account | `https://uncensoredlabs.dev/v1` | 40 |
-| 19 | **[Featherless.ai](../providers/featherless-ai.md)** | 💳 Paid | No free tier found; plans/pay-as-you-go from $5 credit. Has an "Uncensored LLMs" filter in its catalog. | Account + plan | `https://api.featherless.ai/v1` | 37 |
-| 22 | **[Arli AI](../providers/arli-ai.md)** | 💳 Paid | Archived note: earlier free accounts could use each model 5 requests every 2 days; current pricing page lists paid… | Account | `https://api.arliai.com/v1` | 35 |
-| 23 | **[Mancer](../providers/mancer.md)** | 💳 Paid | Homepage says "Sign up to use a pretty good LLM as much as you want, for free" (age of claim unknown). | Account | `https://neuro.mancer.tech/oai/v1` | 33 |
-| 24 | **[Refuseless](../providers/refuseless.md)** | 💳 Paid | No free tier found. | Account | `https://refuseless.com/v1` | 32 |
-| 25 | **[Chutes.ai](../providers/chutes-ai.md)** | 💳 Paid | No free tier found (pricing page: prepaid credits). | Account + prepaid balance | `https://llm.chutes.ai/v1` | 30 |
-| 26 | **[unrestricted.sh](../providers/unrestricted-sh.md)** | 💳 Paid | No free tier found. | Account | `https://unrestricted.sh/v1` | 30 |
-| 27 | **[RedPill (Phala TEE)](../providers/redpill.md)** | 💳 Paid | No free tier found. | Account | `https://api.redpill.ai/v1` | 29 |
-| 28 | **[NEAR AI Cloud](../providers/near-ai-cloud.md)** | 💳 Paid | No free tier found. | Account | `https://cloud-api.near.ai/v1` | 27 |
+| 13 | **[Alvarious](../providers/alvarious.md)** | 💳 Paid | No free credits. Prepaid balance from $1 (USDC) or $7 (card); pay per token, no subscription. | Account + email 2FA | `https://api.alvarious.com/v1` | 45 |
+| 14 | **[AI/ML API](../providers/ai-ml-api.md)** | 💳 Paid | Official docs 2026-12-11: "The Free Tier is currently paused." Third-party pages claiming free uncensored Qwen4 35B… | Account | `https://api.aimlapi.com/v1` | 44 |
+| 15 | **[BF16](../providers/bf16.md)** | 💳 Paid | Site states "No card"; no free quota found on the page. | Account | `https://api.bf16.ai/v1` | 44 |
+| 17 | **[Abliteration.ai](../providers/abliteration-ai.md)** | 💳 Paid | Free account to explore the console; eligible new accounts may receive introductory promotional credit; API uses… | Free account, no card to explore | `https://api.abliteration.ai/v1` | 41 |
+| 18 | **[OpenRouter](../providers/openrouter.md)** | 💳 Paid | Free (:free) models exist (14 today: Gemma 4, Nemotron, etc.) but none are uncensored. Uncensored/low-refusal paid… | Account; no card for :free models | `https://openrouter.ai/api/v1` | 40 |
+| 19 | **[UncensoredLabs](../providers/uncensoredlabs.md)** | 💳 Paid | No free tier found on site (prepaid). Free credits are not confirmed. | Account | `https://uncensoredlabs.dev/v1` | 40 |
+| 20 | **[Featherless.ai](../providers/featherless-ai.md)** | 💳 Paid | No free tier found; plans/pay-as-you-go from $5 credit. Has an "Uncensored LLMs" filter in its catalog. | Account + plan | `https://api.featherless.ai/v1` | 37 |
+| 23 | **[Arli AI](../providers/arli-ai.md)** | 💳 Paid | Archived note: earlier free accounts could use each model 5 requests every 2 days; current pricing page lists paid… | Account | `https://api.arliai.com/v1` | 35 |
+| 24 | **[Mancer](../providers/mancer.md)** | 💳 Paid | Homepage says "Sign up to use a pretty good LLM as much as you want, for free" (age of claim unknown). | Account | `https://neuro.mancer.tech/oai/v1` | 33 |
+| 25 | **[Refuseless](../providers/refuseless.md)** | 💳 Paid | No free tier found. | Account | `https://refuseless.com/v1` | 32 |
+| 26 | **[Chutes.ai](../providers/chutes-ai.md)** | 💳 Paid | No free tier found (pricing page: prepaid credits). | Account + prepaid balance | `https://llm.chutes.ai/v1` | 30 |
+| 27 | **[unrestricted.sh](../providers/unrestricted-sh.md)** | 💳 Paid | No free tier found. | Account | `https://unrestricted.sh/v1` | 30 |
+| 28 | **[RedPill (Phala TEE)](../providers/redpill.md)** | 💳 Paid | No free tier found. | Account | `https://api.redpill.ai/v1` | 29 |
+| 29 | **[NEAR AI Cloud](../providers/near-ai-cloud.md)** | 💳 Paid | No free tier found. | Account | `https://cloud-api.near.ai/v1` | 27 |
 
 ## 🔍 Also checked (10)
 

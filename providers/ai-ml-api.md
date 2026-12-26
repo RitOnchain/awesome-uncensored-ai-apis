@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #13 of 28 (score 44/100) |
+| Rank | #14 of 29 (score 44/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (Free Tier paused) |
 | Type | Router |

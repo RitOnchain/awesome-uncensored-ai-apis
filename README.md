@@ -40,7 +40,7 @@
 
 The most complete, **link-checked** map of **uncensored AI** you can use **for free**: APIs, models, Hugging Face Spaces, chat playgrounds and local setups, all verified on 2026-12-11. Uncensored here means models with fewer refusals (abliterated, "heretic", derestricted, Dolphin, Hermes and roleplay fine-tunes) for **fiction, roleplay, research, red-teaming and blunt answers**.
 
-- 🔑 **28 providers, ranked 0-100**: **7 free uncensored APIs** (4 need no key at all), plus free chat and 15 checked-and-paid hosts so you know what *isn't* free
+- 🔑 **29 providers, ranked 0-100**: **7 free uncensored APIs** (4 need no key at all), plus free chat and 16 checked-and-paid hosts so you know what *isn't* free
 - 🚀 **40 model IDs you can call right now**, copy-paste ready
 - 🧠 **1,636 uncensored models** with UGI scores, downloads, licences and 1,127 GGUF links
 - 📊 **The full UGI leaderboard**: 1,383 models scored on willingness and intelligence
@@ -72,7 +72,7 @@ The most complete, **link-checked** map of **uncensored AI** you can use **for f
 
 ## 🔓 Free uncensored APIs (7)
 
-Real, callable APIs with a free tier, ranked. [All 28 providers →](providers/README.md)
+Real, callable APIs with a free tier, ranked. [All 29 providers →](providers/README.md)
 
 | # | Provider | Access | What's free | Base URL |
 |---|---|---|---|---|
@@ -182,9 +182,9 @@ ollama run dolphin3      # 8B uncensored model, runs on most laptops
 
 ---
 
-## 💳 Checked: not free (15)
+## 💳 Checked: not free (16)
 
-We checked these too, so you don't have to. They host uncensored models but have **no free API** right now: [NanoGPT](providers/nanogpt.md), [OpenUncensored](providers/openuncensored.md), [AI/ML API](providers/ai-ml-api.md), [BF16](providers/bf16.md), [Abliteration.ai](providers/abliteration-ai.md), [OpenRouter](providers/openrouter.md), [UncensoredLabs](providers/uncensoredlabs.md), [Featherless.ai](providers/featherless-ai.md), [Arli AI](providers/arli-ai.md), [Mancer](providers/mancer.md), [Refuseless](providers/refuseless.md), [Chutes.ai](providers/chutes-ai.md), [unrestricted.sh](providers/unrestricted-sh.md), [RedPill (Phala TEE)](providers/redpill.md), [NEAR AI Cloud](providers/near-ai-cloud.md).
+We checked these too, so you don't have to. They host uncensored models but have **no free API** right now: [NanoGPT](providers/nanogpt.md), [OpenUncensored](providers/openuncensored.md), [Alvarious](providers/alvarious.md), [AI/ML API](providers/ai-ml-api.md), [BF16](providers/bf16.md), [Abliteration.ai](providers/abliteration-ai.md), [OpenRouter](providers/openrouter.md), [UncensoredLabs](providers/uncensoredlabs.md), [Featherless.ai](providers/featherless-ai.md), [Arli AI](providers/arli-ai.md), [Mancer](providers/mancer.md), [Refuseless](providers/refuseless.md), [Chutes.ai](providers/chutes-ai.md), [unrestricted.sh](providers/unrestricted-sh.md), [RedPill (Phala TEE)](providers/redpill.md), [NEAR AI Cloud](providers/near-ai-cloud.md).
 
 ---
 

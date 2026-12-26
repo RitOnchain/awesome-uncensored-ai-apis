@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #25 of 28 (score 30/100) |
+| Rank | #26 of 29 (score 30/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (prepaid credits) |
 | Type | Decentralised host |

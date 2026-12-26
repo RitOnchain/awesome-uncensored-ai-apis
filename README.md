@@ -109,6 +109,7 @@ AI Horde runs on volunteer GPUs, so replies can take a while and models come and
 | **[NoRefuse.org](https://norefuse.org/uncensored-ai-chatbot)** | 10 free daily turns; chats not stored server-side | None |
 | **[unbottled.ai](https://unbottled.ai/en-GB/story/abliterated-ai-chat)** | Guests get 20 free credits/month | None for guest |
 | **[Venice.ai chat](https://venice.ai/chat)** | Free: base models, 10 text prompts/day, 15 image prompts/day; paid tiers unlimited | Free account |
+| **[SillyTavern Online](https://sillytavern.us/)** | Free starter messages on curated character cards & worldbooks; optional uncensored Limited (18+) mode | Free guest trial; optional account |
 
 [All 14 playgrounds →](playgrounds/README.md)
 

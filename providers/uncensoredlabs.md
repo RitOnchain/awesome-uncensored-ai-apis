@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #18 of 28 (score 40/100) |
+| Rank | #19 of 29 (score 40/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (prepaid from $3) |
 | Type | Direct host |

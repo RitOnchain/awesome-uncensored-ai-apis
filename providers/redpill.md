@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #27 of 28 (score 29/100) |
+| Rank | #28 of 29 (score 29/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid |
 | Type | Router (confidential GPU) |

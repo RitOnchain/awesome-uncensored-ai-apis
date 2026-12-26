@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #6 of 28 (score 72/100) |
+| Rank | #6 of 29 (score 72/100) |
 | Access | 💬 Free chat only (no free API) |
 | Verdict | Free chat (no account) + paid API |
 | Type | Router / chat (340 models) |

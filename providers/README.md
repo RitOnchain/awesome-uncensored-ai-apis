@@ -53,7 +53,7 @@ Every provider we checked for uncensored, abliterated or low-refusal models, ran
 | 27 | **[RedPill (Phala TEE)](../providers/redpill.md)** | 💳 Paid | No free tier found. | Account | `https://api.redpill.ai/v1` | 29 |
 | 28 | **[NEAR AI Cloud](../providers/near-ai-cloud.md)** | 💳 Paid | No free tier found. | Account | `https://cloud-api.near.ai/v1` | 27 |
 
-## 🔍 Also checked (10)
+## 🔍 Also checked (11)
 
 Mainstream hosts we checked for uncensored or roleplay models. Most have none, or need a key to see their list.
 
@@ -69,6 +69,7 @@ Mainstream hosts we checked for uncensored or roleplay models. Most have none, o
 | [Fireworks AI](https://fireworks.ai/) | Not verifiable without API key | — | Model list requires a key (401); not verified. |
 | [Hyperbolic](https://hyperbolic.ai/) | Not verifiable without API key | — | Model list requires a key (401); not verified. |
 | [Grex Labs](https://www.grexlabs.in/) | No (none found) | — | Free anonymous router (30 free models of 304) but none are uncensored by name (checked 2026-12-11). |
+| [RawModels](https://www.rawmodels.ai/docs) | Yes | deepseek-v4.1-flash-1214-uncensored, glm-5.3-raw | One-time $1 signup credit, then pay per token. No recurring free chat API tier. Model list requires a key (401, checked 2026-12-26). |
 
 
 ---

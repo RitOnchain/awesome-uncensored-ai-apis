@@ -78,5 +78,13 @@
   "hosts": "No (none found)",
   "examples": "",
   "note": "Free anonymous router (30 free models of 304) but none are uncensored by name (checked 2026-12-11)."
+ },
+ {
+  "name": "RawModels",
+  "website": "https://www.rawmodels.ai/docs",
+  "base_url": "https://www.rawmodels.ai/v1",
+  "hosts": "Yes",
+  "examples": "deepseek-v4.1-flash-1214-uncensored, glm-5.3-raw",
+  "note": "One-time $1 signup credit, then pay per token. No recurring free chat API tier. Model list requires a key (401, checked 2026-12-26)."
  }
 ]

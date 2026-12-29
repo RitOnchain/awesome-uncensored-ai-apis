@@ -35,4 +35,5 @@ jobs:
             --accept 200,206,301,302,401,403,405,429
             --exclude "claude\.ai" --exclude "x\.com" --exclude "img\.shields\.io" --exclude "localhost" --exclude "127\.0\.0\.1"
             "./*.md" "./guides/*.md" "./providers/*.md" "./playgrounds/*.md" "./local/*.md" "./spaces/*.md"
+            "./models/*.md" "./leaderboard/*.md" "./examples/*.md"
           fail: false

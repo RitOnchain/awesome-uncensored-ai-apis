@@ -11,7 +11,7 @@ Every uncensored, abliterated, "heretic", derestricted, Dolphin, Hermes and role
 
 **By base model:** [Other (461)](family-other.md) · [Qwen (403)](family-qwen.md) · [Llama (229)](family-llama.md) · [Mistral (216)](family-mistral.md) · [Gemma (194)](family-gemma.md) · [Phi (40)](family-phi.md) · [GPT-OSS (32)](family-gptoss.md) · [GLM (25)](family-glm.md) · [DeepSeek (12)](family-deepseek.md) · [Nemotron (11)](family-nemotron.md) · [MiniMax (3)](family-minimax.md) · [OLMo (3)](family-olmo.md) · [Solar (2)](family-solar.md) · [Kimi (2)](family-kimi.md) · [Command (1)](family-command.md) · [Yi (1)](family-yi.md) · [Falcon (1)](family-falcon.md)
 
-**Special lists:** [🆓 Free to try right now](free-to-try.md) · [🚀 Model IDs to call now (40)](use-now.md) · [📦 Small models (≤ 9B, run on a laptop)](small-models.md)
+**Special lists:** [🆓 Free to try right now](free-to-try.md) · [🚀 Model IDs to call now (37)](use-now.md) · [📦 Small models (≤ 9B, run on a laptop)](small-models.md)
 
 ## 🏆 Top 100 overall
 

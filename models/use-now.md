@@ -1,7 +1,7 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[📊 UGI Leaderboard](../leaderboard/README.md)** · **[🤗 Spaces](../spaces/README.md)** · **[💬 Playgrounds](../playgrounds/README.md)** · **[💻 Local](../local/README.md)** · **[🚀 Quickstart](../guides/quickstart.md)**
 
 
-# 🚀 Free uncensored model IDs you can call right now (40)
+# 🚀 Free uncensored model IDs you can call right now (37)
 
 Copy the base URL and model ID into any OpenAI-compatible client. Full walkthrough: [Quickstart](../guides/quickstart.md).
 
@@ -62,16 +62,6 @@ Base URL: `https://gen.pollinations.ai/v1` · [https://pollinations.ai/](https:/
 | `community/tomdacatto/Qwen3.8-27B-Uncensored` | Paid from free Quest pollen balance (key required) | Allowance not verified |
 | `community/tomdacatto/gemma-4-31B-it-uncensored` | Paid from free Quest pollen balance (key required) | Allowance not verified |
 | `community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B` | Paid from free Quest pollen balance (key required) | Allowance not verified |
-
-## uncensored-llm.sbs
-
-Base URL: `https://uncensored-llm.sbs/v1` · [https://uncensored-llm.sbs/](https://uncensored-llm.sbs/)
-
-| Model ID | Free limit | Notes |
-|---|---|---|
-| `uncensored-llm-70b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
-| `uncensored-llm-70b-32b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
-| `uncensored-llm-70b-8b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
 
 ## Unrestrictable (chat)
 

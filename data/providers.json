@@ -207,31 +207,8 @@
   "verified": "2026-12-11"
  },
  {
-  "id": "uncensored-llm-sbs",
-  "rank": 10,
-  "name": "uncensored-llm.sbs",
-  "type": "Keyless public endpoint",
-  "verdict": "Free API - keyless (claimed)",
-  "tier": "free-api-no-key",
-  "score": 54,
-  "website": "https://uncensored-llm.sbs/",
-  "key_url": "https://uncensored-llm.sbs/",
-  "base_url": "https://uncensored-llm.sbs/v1",
-  "openai_compatible": "Yes",
-  "models_examples": "uncensored-llm-70b, uncensored-llm-70b-32b, uncensored-llm-70b-8b",
-  "models_live": "3 uncensored/abliterated of 3 listed",
-  "free": "Claims free, no signup, no key; models uncensored-llm-70b / -70b-32b / -70b-8b.",
-  "signup": "None",
-  "pricing": "Free",
-  "score_breakdown": "Free access 36/40 | Uncensored breadth 3/25 | API usability 10/15 | Verified live 3/10 | Limits 2/10",
-  "why": "Keyless claim not confirmed end-to-end.",
-  "verification": "Live 2026-12-11: /v1/models lists 3 models; test chat returned HTTP rate-limit error (\"try again in 108s\"), so completions not confirmed.",
-  "caveats": "Model names are incoherent (70b-8b); provenance and real model unknown; aggressive rate limiting; treat as unverified.",
-  "verified": "2026-12-11"
- },
- {
   "id": "openuncensored",
-  "rank": 11,
+  "rank": 10,
   "name": "OpenUncensored",
   "type": "Router (prepaid)",
   "verdict": "Paid (no-signup, from $5)",
@@ -254,7 +231,7 @@
  },
  {
   "id": "infermatic",
-  "rank": 12,
+  "rank": 11,
   "name": "Infermatic",
   "type": "Direct host",
   "verdict": "Free web chat only; API paid",
@@ -277,7 +254,7 @@
  },
  {
   "id": "ai-ml-api",
-  "rank": 13,
+  "rank": 12,
   "name": "AI/ML API",
   "type": "Router",
   "verdict": "Paid (Free Tier paused)",
@@ -300,7 +277,7 @@
  },
  {
   "id": "bf16",
-  "rank": 14,
+  "rank": 13,
   "name": "BF16",
   "type": "Direct host",
   "verdict": "Paid (no card needed to start)",
@@ -323,7 +300,7 @@
  },
  {
   "id": "nomask-ai",
-  "rank": 15,
+  "rank": 14,
   "name": "NoMask.ai",
   "type": "Free chat",
   "verdict": "Free chat (no account)",
@@ -346,7 +323,7 @@
  },
  {
   "id": "abliteration-ai",
-  "rank": 16,
+  "rank": 15,
   "name": "Abliteration.ai",
   "type": "Direct host (own abliterated models)",
   "verdict": "Free account; API on prepaid credit",
@@ -369,7 +346,7 @@
  },
  {
   "id": "openrouter",
-  "rank": 17,
+  "rank": 16,
   "name": "OpenRouter",
   "type": "Router",
   "verdict": "No free uncensored model; paid cheap",
@@ -392,7 +369,7 @@
  },
  {
   "id": "uncensoredlabs",
-  "rank": 18,
+  "rank": 17,
   "name": "UncensoredLabs",
   "type": "Direct host",
   "verdict": "Paid (prepaid from $3)",
@@ -415,7 +392,7 @@
  },
  {
   "id": "featherless-ai",
-  "rank": 19,
+  "rank": 18,
   "name": "Featherless.ai",
   "type": "Direct host (HF long tail)",
   "verdict": "Paid (subscription / PAYG)",
@@ -438,7 +415,7 @@
  },
  {
   "id": "norefuse-org",
-  "rank": 20,
+  "rank": 19,
   "name": "NoRefuse.org",
   "type": "Free chat",
   "verdict": "Free chat (no login)",
@@ -461,7 +438,7 @@
  },
  {
   "id": "unbottled-ai",
-  "rank": 21,
+  "rank": 20,
   "name": "unbottled.ai",
   "type": "Free chat (credits)",
   "verdict": "Free chat credits (guest)",
@@ -484,7 +461,7 @@
  },
  {
   "id": "arli-ai",
-  "rank": 22,
+  "rank": 21,
   "name": "Arli AI",
   "type": "Direct host",
   "verdict": "Paid; old free tier unconfirmed",
@@ -507,7 +484,7 @@
  },
  {
   "id": "mancer",
-  "rank": 23,
+  "rank": 22,
   "name": "Mancer",
   "type": "Direct host",
   "verdict": "Free signup claimed (unverified)",
@@ -530,7 +507,7 @@
  },
  {
   "id": "refuseless",
-  "rank": 24,
+  "rank": 23,
   "name": "Refuseless",
   "type": "Direct host",
   "verdict": "Paid (prepaid)",
@@ -553,7 +530,7 @@
  },
  {
   "id": "chutes-ai",
-  "rank": 25,
+  "rank": 24,
   "name": "Chutes.ai",
   "type": "Decentralised host",
   "verdict": "Paid (prepaid credits)",
@@ -576,7 +553,7 @@
  },
  {
   "id": "unrestricted-sh",
-  "rank": 26,
+  "rank": 25,
   "name": "unrestricted.sh",
   "type": "Direct host",
   "verdict": "Paid",
@@ -599,7 +576,7 @@
  },
  {
   "id": "redpill",
-  "rank": 27,
+  "rank": 26,
   "name": "RedPill (Phala TEE)",
   "type": "Router (confidential GPU)",
   "verdict": "Paid",
@@ -622,7 +599,7 @@
  },
  {
   "id": "near-ai-cloud",
-  "rank": 28,
+  "rank": 27,
   "name": "NEAR AI Cloud",
   "type": "Direct host (TEE)",
   "verdict": "Paid",

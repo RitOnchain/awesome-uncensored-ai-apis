@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #11 of 28 (score 52/100) |
+| Rank | #10 of 27 (score 52/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (no-signup, from $5) |
 | Type | Router (prepaid) |

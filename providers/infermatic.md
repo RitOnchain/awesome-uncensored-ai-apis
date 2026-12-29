@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #12 of 28 (score 47/100) |
+| Rank | #11 of 27 (score 47/100) |
 | Access | 💬 Free chat only (no free API) |
 | Verdict | Free web chat only; API paid |
 | Type | Direct host |

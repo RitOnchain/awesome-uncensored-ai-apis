@@ -184,30 +184,6 @@
   "notes": "Allowance not verified"
  },
  {
-  "provider": "uncensored-llm.sbs",
-  "link": "https://uncensored-llm.sbs/",
-  "base_url": "https://uncensored-llm.sbs/v1",
-  "model": "uncensored-llm-70b",
-  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
-  "notes": "Unverified/incoherent model names"
- },
- {
-  "provider": "uncensored-llm.sbs",
-  "link": "https://uncensored-llm.sbs/",
-  "base_url": "https://uncensored-llm.sbs/v1",
-  "model": "uncensored-llm-70b-32b",
-  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
-  "notes": "Unverified/incoherent model names"
- },
- {
-  "provider": "uncensored-llm.sbs",
-  "link": "https://uncensored-llm.sbs/",
-  "base_url": "https://uncensored-llm.sbs/v1",
-  "model": "uncensored-llm-70b-8b",
-  "limit": "Keyless; rate limited (test call blocked with 108s retry)",
-  "notes": "Unverified/incoherent model names"
- },
- {
   "provider": "Unrestrictable (chat)",
   "link": "https://unrestrictable.ai/chat",
   "base_url": "(web chat only for free turns)",

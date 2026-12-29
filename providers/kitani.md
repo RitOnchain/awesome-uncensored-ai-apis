@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #4 of 28 (score 76/100) |
+| Rank | #4 of 27 (score 76/100) |
 | Access | 🔑 Free API with a free account |
 | Verdict | Free API tier (free account) |
 | Type | Direct host (Bittensor subnet 132) |

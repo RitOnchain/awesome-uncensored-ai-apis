@@ -40,7 +40,7 @@
 
 The most complete, **link-checked** map of **uncensored AI** you can use **for free**: APIs, models, Hugging Face Spaces, chat playgrounds and local setups, all verified on {{VERIFIED}}. Uncensored here means models with fewer refusals (abliterated, "heretic", derestricted, Dolphin, Hermes and roleplay fine-tunes) for **fiction, roleplay, research, red-teaming and blunt answers**.
 
-- 🔑 **{{C_PROVIDERS}} providers, ranked 0-100**: **{{C_FREE_API}} free uncensored APIs** (4 need no key at all), plus free chat and {{C_PAID}} checked-and-paid hosts so you know what *isn't* free
+- 🔑 **{{C_PROVIDERS}} providers, ranked 0-100**: **{{C_FREE_API}} free uncensored APIs** (3 need no key at all), plus free chat and {{C_PAID}} checked-and-paid hosts so you know what *isn't* free
 - 🚀 **{{C_MODEL_IDS}} model IDs you can call right now**, copy-paste ready
 - 🧠 **{{C_MODELS}} uncensored models** with UGI scores, downloads, licences and {{C_GGUF}} GGUF links
 - 📊 **The full UGI leaderboard**: {{C_UGI}} models scored on willingness and intelligence

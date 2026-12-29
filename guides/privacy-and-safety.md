@@ -11,7 +11,6 @@
 | [AI Horde](../providers/ai-horde.md) | Your prompt goes to a **volunteer's computer**. Anyone running a worker can, in principle, read it. Never send personal data. |
 | [APIsFreeLLM](../providers/apisfreellm.md) | Logs IP, user-agent and request sizes, and embeds promotional links in replies. |
 | [Kitani](../providers/kitani.md) | Served by decentralised miners (Bittensor). Privacy is unknown. |
-| [uncensored-llm.sbs](../providers/uncensored-llm-sbs.md) | Unknown operator and model provenance. Treat it as public. |
 | Hugging Face Spaces | The Space owner's code sees your input. Read the Space before sending anything private. |
 | Venice.ai and other privacy-focused paid hosts | State that prompts are not stored. Read their current policy. |
 | **Local (Ollama, LM Studio, llama.cpp)** | **Nothing leaves your machine.** The only fully private option. |

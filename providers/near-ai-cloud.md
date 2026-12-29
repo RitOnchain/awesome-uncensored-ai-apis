@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #28 of 28 (score 27/100) |
+| Rank | #27 of 27 (score 27/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid |
 | Type | Direct host (TEE) |

@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #22 of 28 (score 35/100) |
+| Rank | #21 of 27 (score 35/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid; old free tier unconfirmed |
 | Type | Direct host |

@@ -38,7 +38,7 @@ Free API no account: AI Horde (anonymous key 0000000000), APIsFreeLLM. Free tier
 
 ## Key caveats
 
-AI/ML API: its docs state the free tier is currently paused, so it is recorded as paid. Hugging Face free accounts no longer get monthly Inference Provider credits. OpenRouter and Venice host few uncensored models and not free. Keyless services (AI Horde, APIsFreeLLM, uncensored-llm.sbs) may log prompts and are not private. AI Horde is a volunteer queue: models come and go and anonymous users are served last. uncensored-llm.sbs: its test call hit a rate limit so completions were never confirmed.
+AI/ML API: its docs state the free tier is currently paused, so it is recorded as paid. Hugging Face free accounts no longer get monthly Inference Provider credits. OpenRouter and Venice host few uncensored models and not free. Keyless services (AI Horde, APIsFreeLLM) may log prompts and are not private. AI Horde is a volunteer queue: models come and go and anonymous users are served last.
 
 ## Unverified items
 

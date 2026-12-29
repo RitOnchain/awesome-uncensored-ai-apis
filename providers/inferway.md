@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #2 of 28 (score 78/100) |
+| Rank | #2 of 27 (score 78/100) |
 | Access | 🔑 Free API with a free account |
 | Verdict | Free API tier (free account) |
 | Type | Direct host / router |

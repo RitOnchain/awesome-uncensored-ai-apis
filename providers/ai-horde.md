@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #1 of 28 (score 83/100) |
+| Rank | #1 of 27 (score 83/100) |
 | Access | 🔓 Free API, no key or no account |
 | Verdict | Free API - no account needed |
 | Type | Community volunteer network (free) |

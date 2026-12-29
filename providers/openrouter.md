@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #17 of 28 (score 40/100) |
+| Rank | #16 of 27 (score 40/100) |
 | Access | 💳 Checked: not free |
 | Verdict | No free uncensored model; paid cheap |
 | Type | Router |

@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #18 of 28 (score 40/100) |
+| Rank | #17 of 27 (score 40/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (prepaid from $3) |
 | Type | Direct host |
@@ -27,14 +27,6 @@
 | Website | [https://uncensoredlabs.dev/](https://uncensoredlabs.dev/) |
 | Get a key / sign up | [https://uncensoredlabs.dev/](https://uncensoredlabs.dev/) |
 | Last verified | 2026-12-11 |
-
-## Free model IDs you can call now (3)
-
-| Model ID | Free limit | Notes |
-|---|---|---|
-| `uncensored-llm-70b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
-| `uncensored-llm-70b-32b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
-| `uncensored-llm-70b-8b` | Keyless; rate limited (test call blocked with 108s retry) | Unverified/incoherent model names |
 
 ## Uncensored models offered (examples)
 
@@ -53,7 +45,7 @@ from openai import OpenAI  # pip install openai
 
 client = OpenAI(base_url="https://uncensoredlabs.dev/v1", api_key=os.environ["API_KEY"])
 reply = client.chat.completions.create(
-    model="uncensored-llm-70b",
+    model="deepseek-v4.1-flash-1017-abliterated",
     messages=[{"role": "user", "content": "Write a dark, morally grey villain monologue in 5 lines."}],
 )
 print(reply.choices[0].message.content)

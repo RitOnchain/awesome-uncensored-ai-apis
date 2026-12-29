@@ -11,7 +11,7 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-uncensored-ai-apis)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-uncensored-ai-apis?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-uncensored-ai-apis/stargazers)
-[![Free APIs](https://img.shields.io/badge/free_uncensored_APIs-7-D97757?style=flat-square)](providers/README.md)
+[![Free APIs](https://img.shields.io/badge/free_uncensored_APIs-6-D97757?style=flat-square)](providers/README.md)
 [![Models](https://img.shields.io/badge/uncensored_models-1636-D97757?style=flat-square)](models/README.md)
 [![Spaces](https://img.shields.io/badge/free_Spaces-88-D97757?style=flat-square)](spaces/README.md)
 [![Verified](https://img.shields.io/badge/last_verified-2026--12--11-1f7a5a?style=flat-square)](leaderboard/method.md)
@@ -40,8 +40,8 @@
 
 The most complete, **link-checked** map of **uncensored AI** you can use **for free**: APIs, models, Hugging Face Spaces, chat playgrounds and local setups, all verified on 2026-12-11. Uncensored here means models with fewer refusals (abliterated, "heretic", derestricted, Dolphin, Hermes and roleplay fine-tunes) for **fiction, roleplay, research, red-teaming and blunt answers**.
 
-- 🔑 **28 providers, ranked 0-100**: **7 free uncensored APIs** (4 need no key at all), plus free chat and 15 checked-and-paid hosts so you know what *isn't* free
-- 🚀 **40 model IDs you can call right now**, copy-paste ready
+- 🔑 **27 providers, ranked 0-100**: **6 free uncensored APIs** (3 need no key at all), plus free chat and 15 checked-and-paid hosts so you know what *isn't* free
+- 🚀 **37 model IDs you can call right now**, copy-paste ready
 - 🧠 **1,636 uncensored models** with UGI scores, downloads, licences and 1,127 GGUF links
 - 📊 **The full UGI leaderboard**: 1,383 models scored on willingness and intelligence
 - 🤗 **88 free Hugging Face Spaces** that work today (70 running), with Python code to call them
@@ -70,9 +70,9 @@ The most complete, **link-checked** map of **uncensored AI** you can use **for f
 
 ---
 
-## 🔓 Free uncensored APIs (7)
+## 🔓 Free uncensored APIs (6)
 
-Real, callable APIs with a free tier, ranked. [All 28 providers →](providers/README.md)
+Real, callable APIs with a free tier, ranked. [All 27 providers →](providers/README.md)
 
 | # | Provider | Access | What's free | Base URL |
 |---|---|---|---|---|
@@ -82,7 +82,6 @@ Real, callable APIs with a free tier, ranked. [All 28 providers →](providers/R
 | 4 | **[Kitani](providers/kitani.md)** | 🔑 Free account | Free: 200 requests/day, 20 requests/min, 4 Qwen models incl. Qwen4 35B-A3B Uncensored, Qwen4 35B-A3B… | `https://api.kitani.ai/v1` |
 | 5 | **[Hugging Face Spaces (Gradio)](providers/hugging-face-spaces.md)** | 🔓 No key | Public Spaces can be called free from gradio_client; ZeroGPU quotas apply for free accounts; Spaces may… | `https://<space-subdomain>.hf.space (Gradio /gradio_api)` |
 | 9 | **[Pollinations.ai](providers/pollinations-ai.md)** | 🔑 Free account | Free "Quest" pollen balance earned by completing tasks / first API key reward; community-hosted uncensored… | `https://gen.pollinations.ai/v1` |
-| 10 | **[uncensored-llm.sbs](providers/uncensored-llm-sbs.md)** | 🔓 No key | Claims free, no signup, no key; models uncensored-llm-70b / -70b-32b / -70b-8b. | `https://uncensored-llm.sbs/v1` |
 
 ### Try it now (no account)
 

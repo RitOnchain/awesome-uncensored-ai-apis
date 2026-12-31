@@ -184,8 +184,31 @@
   "verified": "2026-12-11"
  },
  {
-  "id": "pollinations-ai",
+  "id": "legacystore",
   "rank": 9,
+  "name": "LegacyStore",
+  "type": "Gateway / router for abliterated open-weight models",
+  "verdict": "Free API trial credit (one-time $0.20); paid pay-as-you-go",
+  "tier": "free-api-account",
+  "score": 60,
+  "website": "https://legacystore.store/",
+  "key_url": "https://legacystore.store/en/llm",
+  "base_url": "https://legacystore.store/v1",
+  "openai_compatible": "Yes (+ Anthropic Messages API at /v1/messages)",
+  "models_examples": "deepseek-v4.1-flash-abliterated, qwen4-35b-abliterated, glm-5.3-flash-abliterated, deepseek-v4.1-flash-abliterated-fast, glm-5.3-abliterated, kimi-k3.1-pro-abliterated, glm-5.4-abliterated",
+  "models_live": "7 uncensored/abliterated of 7 listed",
+  "free": "One-time $0.20 trial API credit after linking Telegram (no deposit, once per account); keyless Qwen4 35B demo limited to 12 requests/hour per IP. Ongoing API usage is paid pay-as-you-go.",
+  "signup": "Account + Telegram link for the trial; no card required",
+  "pricing": "From $0.06 in / $0.17 out per 1M (Qwen4 35B Abliterated); DeepSeek V4.1 Flash $0.11/$0.40",
+  "score_breakdown": "Free access 20/40 | Uncensored breadth 12/25 | API usability 15/15 | Verified live 9/10 | Limits 4/10",
+  "why": "Seven abliterated GLM, DeepSeek, Kimi and Qwen models under one OpenAI-compatible key, with low per-token pricing and a one-time $0.20 trial key.",
+  "verification": "Live 2026-12-31: authenticated GET /v1/models returned 7 abliterated models; POST /v1/chat/completions returned 200 with usage; streaming returned SSE deltas, [DONE], and usage when stream_options.include_usage=true; one native tool-calling probe returned tool_calls. Unauthenticated /v1/models returns 401. Trial and pricing terms read from https://legacystore.store/en/llm.",
+  "caveats": "Trial credit is one-time ($0.20 after linking Telegram), not an ongoing free tier; 30 requests/min per key; max_tokens is clamped to 8192. Model availability and output quality depend on the upstream model pool.",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "pollinations-ai",
+  "rank": 10,
   "name": "Pollinations.ai",
   "type": "Open gateway (community models)",
   "verdict": "Free via Quest/Pollen credits (key needed)",
@@ -208,7 +231,7 @@
  },
  {
   "id": "uncensored-llm-sbs",
-  "rank": 10,
+  "rank": 11,
   "name": "uncensored-llm.sbs",
   "type": "Keyless public endpoint",
   "verdict": "Free API - keyless (claimed)",
@@ -231,7 +254,7 @@
  },
  {
   "id": "openuncensored",
-  "rank": 11,
+  "rank": 12,
   "name": "OpenUncensored",
   "type": "Router (prepaid)",
   "verdict": "Paid (no-signup, from $5)",
@@ -254,7 +277,7 @@
  },
  {
   "id": "infermatic",
-  "rank": 12,
+  "rank": 13,
   "name": "Infermatic",
   "type": "Direct host",
   "verdict": "Free web chat only; API paid",
@@ -277,7 +300,7 @@
  },
  {
   "id": "ai-ml-api",
-  "rank": 13,
+  "rank": 14,
   "name": "AI/ML API",
   "type": "Router",
   "verdict": "Paid (Free Tier paused)",
@@ -300,7 +323,7 @@
  },
  {
   "id": "bf16",
-  "rank": 14,
+  "rank": 15,
   "name": "BF16",
   "type": "Direct host",
   "verdict": "Paid (no card needed to start)",
@@ -323,7 +346,7 @@
  },
  {
   "id": "nomask-ai",
-  "rank": 15,
+  "rank": 16,
   "name": "NoMask.ai",
   "type": "Free chat",
   "verdict": "Free chat (no account)",
@@ -346,7 +369,7 @@
  },
  {
   "id": "abliteration-ai",
-  "rank": 16,
+  "rank": 17,
   "name": "Abliteration.ai",
   "type": "Direct host (own abliterated models)",
   "verdict": "Free account; API on prepaid credit",
@@ -369,7 +392,7 @@
  },
  {
   "id": "openrouter",
-  "rank": 17,
+  "rank": 18,
   "name": "OpenRouter",
   "type": "Router",
   "verdict": "No free uncensored model; paid cheap",
@@ -392,7 +415,7 @@
  },
  {
   "id": "uncensoredlabs",
-  "rank": 18,
+  "rank": 19,
   "name": "UncensoredLabs",
   "type": "Direct host",
   "verdict": "Paid (prepaid from $3)",
@@ -415,7 +438,7 @@
  },
  {
   "id": "featherless-ai",
-  "rank": 19,
+  "rank": 20,
   "name": "Featherless.ai",
   "type": "Direct host (HF long tail)",
   "verdict": "Paid (subscription / PAYG)",
@@ -438,7 +461,7 @@
  },
  {
   "id": "norefuse-org",
-  "rank": 20,
+  "rank": 21,
   "name": "NoRefuse.org",
   "type": "Free chat",
   "verdict": "Free chat (no login)",
@@ -461,7 +484,7 @@
  },
  {
   "id": "unbottled-ai",
-  "rank": 21,
+  "rank": 22,
   "name": "unbottled.ai",
   "type": "Free chat (credits)",
   "verdict": "Free chat credits (guest)",
@@ -484,7 +507,7 @@
  },
  {
   "id": "arli-ai",
-  "rank": 22,
+  "rank": 23,
   "name": "Arli AI",
   "type": "Direct host",
   "verdict": "Paid; old free tier unconfirmed",
@@ -507,7 +530,7 @@
  },
  {
   "id": "mancer",
-  "rank": 23,
+  "rank": 24,
   "name": "Mancer",
   "type": "Direct host",
   "verdict": "Free signup claimed (unverified)",
@@ -530,7 +553,7 @@
  },
  {
   "id": "refuseless",
-  "rank": 24,
+  "rank": 25,
   "name": "Refuseless",
   "type": "Direct host",
   "verdict": "Paid (prepaid)",
@@ -553,7 +576,7 @@
  },
  {
   "id": "chutes-ai",
-  "rank": 25,
+  "rank": 26,
   "name": "Chutes.ai",
   "type": "Decentralised host",
   "verdict": "Paid (prepaid credits)",
@@ -576,7 +599,7 @@
  },
  {
   "id": "unrestricted-sh",
-  "rank": 26,
+  "rank": 27,
   "name": "unrestricted.sh",
   "type": "Direct host",
   "verdict": "Paid",
@@ -599,7 +622,7 @@
  },
  {
   "id": "redpill",
-  "rank": 27,
+  "rank": 28,
   "name": "RedPill (Phala TEE)",
   "type": "Router (confidential GPU)",
   "verdict": "Paid",
@@ -622,7 +645,7 @@
  },
  {
   "id": "near-ai-cloud",
-  "rank": 28,
+  "rank": 29,
   "name": "NEAR AI Cloud",
   "type": "Direct host (TEE)",
   "verdict": "Paid",

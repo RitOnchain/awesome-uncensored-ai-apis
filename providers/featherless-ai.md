@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #19 of 28 (score 37/100) |
+| Rank | #20 of 29 (score 37/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Paid (subscription / PAYG) |
 | Type | Direct host (HF long tail) |

@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #10 of 28 (score 54/100) |
+| Rank | #11 of 29 (score 54/100) |
 | Access | 🔓 Free API, no key or no account |
 | Verdict | Free API - keyless (claimed) |
 | Type | Keyless public endpoint |

@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #9 of 28 (score 57/100) |
+| Rank | #10 of 29 (score 57/100) |
 | Access | 🔑 Free API with a free account |
 | Verdict | Free via Quest/Pollen credits (key needed) |
 | Type | Open gateway (community models) |

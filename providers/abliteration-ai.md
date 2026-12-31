@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #16 of 28 (score 41/100) |
+| Rank | #17 of 29 (score 41/100) |
 | Access | 💳 Checked: not free |
 | Verdict | Free account; API on prepaid credit |
 | Type | Direct host (own abliterated models) |

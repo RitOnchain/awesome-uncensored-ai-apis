@@ -14,7 +14,7 @@
 
 |  |  |
 |---|---|
-| Rank | #5 of 28 (score 75/100) |
+| Rank | #5 of 29 (score 75/100) |
 | Access | 🔓 Free API, no key or no account |
 | Verdict | Free - public Spaces, no key needed |
 | Type | Free hosted demos with API |

@@ -30,6 +30,16 @@
   "verification": "Page loaded; Horde models verified live"
  },
  {
+  "name": "Vega Chat",
+  "url": "https://pacodelavega.online/?mode=uncensored",
+  "type": "Free web UI for AI Horde",
+  "free": "Free browser chat on AI Horde workers; instant 24h OpenAI-compatible API key via POST /api/v1/api-keys with no account",
+  "signup": "None",
+  "notes": "Open-source CLI & local AI Horde OpenAI proxy at https://github.com/pacodelavega/distributed-local-llm",
+  "link_status": "OK",
+  "verification": "Verified 2027-01-02"
+ },
+ {
   "name": "NoRefuse.org",
   "url": "https://norefuse.org/uncensored-ai-chatbot",
   "type": "Free chat, no login",

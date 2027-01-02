@@ -102,5 +102,13 @@
   "how": "\"Training-free language model modification: Remove censorship, suppress slop...\" - produces many of the \"heretic\" models in the catalogue",
   "cost": "Free, open source",
   "notes": "Used by Hugging Face \"heretic\" models (see Uncensored Models sheet)"
+ },
+ {
+  "name": "distributed-local-llm (horde_proxy.py)",
+  "url": "https://github.com/pacodelavega/distributed-local-llm",
+  "type": "Local AI Horde -> OpenAI API proxy & CLI",
+  "how": "Stdlib Python proxy (http://127.0.0.1:8080/v1) and CLI talking directly to aihorde.net/api/v2; includes configs for Cline, Roo Code, Continue, Open WebUI",
+  "cost": "Free, open source (MIT)",
+  "notes": "Zero pip dependencies; handles KudosUpfront clamping automatically"
  }
 ]

@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[📊 UGI Leaderboard](../leaderboard/README.md)** · **[🤗 Spaces](../spaces/README.md)** · **[💬 Playgrounds](../playgrounds/README.md)** · **[💻 Local](../local/README.md)** · **[🚀 Quickstart](../guides/quickstart.md)**
 
-# 💬 Free uncensored chat playgrounds (14)
+# 💬 Free uncensored chat playgrounds (15)
 
 Chat in the browser, no code. Most have a small free daily allowance and **no API**. For an API, see [providers](../providers/README.md).
 
@@ -9,6 +9,7 @@ Chat in the browser, no code. Most have a small free daily allowance and **no AP
 | **[Unrestrictable chat](https://unrestrictable.ai/chat)** | Free chat, no account | 10 free turns/day with no account on ~200 models; free account adds 10 messages + 2 images/day | None to try | Hundreds of uncensored/abliterated models (live list: 266 strict matches) | Page text read 2026-12-11 |
 | **[NoMask.ai chat](https://nomask.ai/chat)** | Free chat, no account | Free plan forever; guests chat with included models within a daily allowance | None | DeepSeek V4.1 Flash 1017 Uncensored, GLM 5.3 Flash Uncensored, Qwen4 35B A3B Uncensored | Page text read 2026-12-11 |
 | **[KoboldAI Lite](https://lite.koboldai.net/)** | Free web UI for AI Horde | Runs on AI Horde volunteer workers (free); page also notes Pollinations.ai text API is free without key… | None (anonymous Horde key) | Whatever Horde workers serve: heretic/uncensored Gemma 4, Cydonia, Stheno, Skyfall ... | Page loaded; Horde models verified live |
+| **[Vega Chat](https://pacodelavega.online/?mode=uncensored)** | Free web UI for AI Horde | Free browser chat on AI Horde workers; instant 24h OpenAI-compatible API key via POST /api/v1/api-keys with… | None | Open-source CLI & local AI Horde OpenAI proxy at https://github.com/pacodelavega/distributed-local-llm | Verified 2027-01-02 |
 | **[NoRefuse.org](https://norefuse.org/uncensored-ai-chatbot)** | Free chat, no login | 10 free daily turns; chats not stored server-side | None | Abliterated chat (model list not published) | Page text read 2026-12-11 |
 | **[unbottled.ai](https://unbottled.ai/en-GB/story/abliterated-ai-chat)** | Free chat credits | Guests get 20 free credits/month | None for guest | 8 abliterated models (Qwen 4 35B Uncensored, GLM 5.3 Flash Uncensored, DeepSeek V4.1 Flash Uncensored ...) | Page text read 2026-12-11 |
 | **[Venice.ai chat](https://venice.ai/chat)** | Free account tier | Free: base models, 10 text prompts/day, 15 image prompts/day; paid tiers unlimited | Free account | Venice Uncensored family (see Providers sheet) | Pricing page read 2026-12-11 |

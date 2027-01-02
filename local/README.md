@@ -1,6 +1,6 @@
 **[🏠 Home](../README.md)** · **[🔑 Providers](../providers/README.md)** · **[🧠 Models](../models/README.md)** · **[📊 UGI Leaderboard](../leaderboard/README.md)** · **[🤗 Spaces](../spaces/README.md)** · **[💬 Playgrounds](../playgrounds/README.md)** · **[💻 Local](../local/README.md)** · **[🚀 Quickstart](../guides/quickstart.md)**
 
-# 💻 Run uncensored models locally (13 tools, 92 Ollama models)
+# 💻 Run uncensored models locally (14 tools, 92 Ollama models)
 
 Free, private, no limits, nothing leaves your computer. This is the most reliable way to use uncensored models.
 
@@ -19,6 +19,7 @@ Free, private, no limits, nothing leaves your computer. This is the most reliabl
 | **[Msty](https://msty.ai/)** | Desktop app | Local + remote model chat UI | Free tier (not re-verified) | Closed-source app |
 | **[LocalAI](https://localai.io/)** | Self-hosted OpenAI-compatible server | Run GGUF models behind an OpenAI-compatible API | Free, open source | — |
 | **[Heretic (abliteration tool)](https://github.com/p-e-w/heretic)** | Tool to remove refusals from a model | "Training-free language model modification: Remove censorship, suppress slop..." - produces many of the "heretic"… | Free, open source | Used by Hugging Face "heretic" models (see Uncensored Models sheet) |
+| **[distributed-local-llm (horde_proxy.py)](https://github.com/pacodelavega/distributed-local-llm)** | Local AI Horde -> OpenAI API proxy & CLI | Stdlib Python proxy (http://127.0.0.1:8080/v1) and CLI talking directly to aihorde.net/api/v2; includes configs for… | Free, open source (MIT) | Zero pip dependencies; handles KudosUpfront clamping automatically |
 
 ## 60-second start
 

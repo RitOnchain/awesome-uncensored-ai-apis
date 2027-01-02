@@ -45,7 +45,7 @@ The most complete, **link-checked** map of **uncensored AI** you can use **for f
 - 🧠 **1,636 uncensored models** with UGI scores, downloads, licences and 1,127 GGUF links
 - 📊 **The full UGI leaderboard**: 1,383 models scored on willingness and intelligence
 - 🤗 **88 free Hugging Face Spaces** that work today (70 running), with Python code to call them
-- 💬 **14 free chat playgrounds** · 💻 **13 local tools + 92 Ollama models** for unlimited private use
+- 💬 **15 free chat playgrounds** · 💻 **14 local tools + 92 Ollama models** for unlimited private use
 - 🔗 **Every link checked.** Broken, paused or erroring entries are left out.
 
 > [!TIP]
@@ -106,11 +106,11 @@ AI Horde runs on volunteer GPUs, so replies can take a while and models come and
 | **[Unrestrictable chat](https://unrestrictable.ai/chat)** | 10 free turns/day with no account on ~200 models; free account adds 10 messages + 2 images/day | None to try |
 | **[NoMask.ai chat](https://nomask.ai/chat)** | Free plan forever; guests chat with included models within a daily allowance | None |
 | **[KoboldAI Lite](https://lite.koboldai.net/)** | Runs on AI Horde volunteer workers (free); page also notes Pollinations.ai text API is free… | None (anonymous Horde key) |
+| **[Vega Chat](https://pacodelavega.online/?mode=uncensored)** | Free browser chat on AI Horde workers; instant 24h OpenAI-compatible API key via POST… | None |
 | **[NoRefuse.org](https://norefuse.org/uncensored-ai-chatbot)** | 10 free daily turns; chats not stored server-side | None |
 | **[unbottled.ai](https://unbottled.ai/en-GB/story/abliterated-ai-chat)** | Guests get 20 free credits/month | None for guest |
-| **[Venice.ai chat](https://venice.ai/chat)** | Free: base models, 10 text prompts/day, 15 image prompts/day; paid tiers unlimited | Free account |
 
-[All 14 playgrounds →](playgrounds/README.md)
+[All 15 playgrounds →](playgrounds/README.md)
 
 ---
 
@@ -178,7 +178,7 @@ Use them in the browser, or call them free from Python with `gradio_client`. [Al
 ollama run dolphin3      # 8B uncensored model, runs on most laptops
 ```
 
-13 tools (Ollama, LM Studio, llama.cpp, KoboldCpp, SillyTavern…) and 92 uncensored Ollama models with one-line run commands. [Local guide →](local/README.md)
+14 tools (Ollama, LM Studio, llama.cpp, KoboldCpp, SillyTavern…) and 92 uncensored Ollama models with one-line run commands. [Local guide →](local/README.md)
 
 ---
 
